@@ -7,15 +7,11 @@
 <link rel="stylesheet" href="/assets/manometti.css"><script src="/assets/manometti.js" defer></script>
 </head>
 <body>
-<header><strong>MANOMETTI<span> // 20P SYSTEMS</span></strong><a href="/">Esci dal terminale ↗</a></header>
-<main>
-<div class="status"><span class="light"></span> AMBIENTE VIRTUALE <span>SESSIONE 0x20</span></div>
-<h1>ACCESS TERMINAL<span class="cursor" aria-hidden="true">_</span></h1>
-<p class="notice">Simulazione scenografica. Nessun accesso a dispositivi, file o reti reali.</p>
+<header><span>guest@manometti: ~ — terminal</span><nav><button id="pause" type="button" aria-pressed="false">Pausa</button><a href="/">Esci</a></nav></header>
+<main aria-label="Terminale simulato">
+<p class="notice">MANOMETTI shell — simulazione locale · digita help</p>
 <pre id="output" aria-label="Output del terminale"></pre>
-<form id="command-form"><label for="command">guest@20p:~$</label><input id="command" name="command" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" aria-describedby="hint"><button>INVIA</button></form>
-<p id="hint">Comandi: help · scan · decrypt · compiti · clear</p>
-<button id="pause" type="button" aria-pressed="false">Pausa animazione</button>
+<form id="command-form"><label for="command">guest@manometti:~$</label><input id="command" name="command" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" aria-label="Comando terminale" aria-describedby="hint"><button class="submit">Invia</button></form>
+<p id="hint" class="sr-only">Comandi simulati. Freccia su e giù per la cronologia. Ctrl L per pulire.</p>
 </main>
-<footer>LOCAL SIMULATION ONLY <span>NESSUN SISTEMA È STATO MANOMESSO.</span></footer>
 </body></html>
