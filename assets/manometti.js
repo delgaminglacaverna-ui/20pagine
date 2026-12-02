@@ -24,7 +24,12 @@
    streaming=true;lastTick=performance.now();rate.hidden=false;
    timer=setInterval(()=>{
      const now=performance.now();streamRows+=Math.floor((now-lastTick)*589208/1000);lastTick=now;
-     const batch=Array.from({length:24},(_,i)=>'18/11/2026  20:20    '+String(1024+(streamRows+i)%99999).padStart(12)+' C:\\MANOMETTI\\cache\\'+(streamRows+i).toString(16).padStart(8,'0')+'.dat');
+     const batch=Array.from({length:24},(_,i)=>{
+       const segment=()=>Array.from({length:3+Math.floor(Math.random()*22)},()=> 'abcdef0123456789'[Math.floor(Math.random()*16)]).join('');
+       const path=Array.from({length:Math.floor(Math.random()*5)},segment);
+       path.push(segment()+'_'+(streamRows+i).toString(16)+['.dat','.dll','.log','.tmp'][Math.floor(Math.random()*4)]);
+       return '18/11/2026  20:20    '+String(1024+(streamRows+i)%99999).padStart(12)+' C:\\MANOMETTI\\'+path.join('\\');
+     });
      print(batch.join('\n'));rate.textContent='589.208 righe/s · '+streamRows.toLocaleString('it-IT')+' righe';
    },80);
  }
