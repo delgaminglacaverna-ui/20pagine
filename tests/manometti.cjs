@@ -2,7 +2,7 @@ const {test}=require('node:test');const assert=require('node:assert/strict');con
 test('terminal is an isolated simulation with safe commands, working exit and reduced motion',()=>{
  const html=fs.readFileSync('manometti.html','utf8');const dom=new JSDOM(html,{runScripts:'outside-only',url:'https://example.org/manometti'});const w=dom.window;
  w.matchMedia=()=>({matches:true});w.fetch=()=>{throw Error('No network allowed');};
- try{w.eval(fs.readFileSync('assets/manometti.js','utf8'));const d=w.document;assert.equal(d.querySelector('a').getAttribute('href'),'/');assert(d.querySelector('.notice').textContent.includes('Simulazione'));
+ try{w.eval(fs.readFileSync('assets/manometti.js','utf8'));const d=w.document;assert.equal(d.querySelector('a').getAttribute('href'),'/');assert(d.querySelector('.notice').textContent.includes('simulazione'));
  assert(d.getElementById('output').textContent.includes('HAI FATTO I COMPITI'));
  const run=command=>{d.getElementById('command').value=command;d.getElementById('command-form').dispatchEvent(new w.Event('submit',{cancelable:true}));};
  run('<img src=x onerror=alert(1)>');assert(!d.querySelector('img'));assert(d.getElementById('output').textContent.includes('<img'));
