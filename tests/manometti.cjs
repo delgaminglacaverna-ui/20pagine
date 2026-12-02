@@ -18,7 +18,7 @@ test('fast directory stream uses bounded batches, pauses, and stops on a new com
  w.eval(fs.readFileSync('assets/manometti.js','utf8'));const d=w.document;
  const run=text=>{d.getElementById('command').value=text;d.getElementById('command-form').dispatchEvent(new w.Event('submit',{cancelable:true}));};
  run('dir /s');assert.equal(timers.size,1);for(let i=0;i<200;i++)for(const tick of [...timers.values()])tick();
- assert(d.getElementById('output').textContent.split('\n').length<=100);assert(d.getElementById('stream-rate').textContent.includes('589.208 righe/s'));
+ const lines=d.getElementById('output').textContent.split('\n');assert(lines.length<=100);assert(new Set(lines.map(line=>line.length)).size>1);assert(lines.every(line=>line.length<220));assert(d.getElementById('stream-rate').textContent.includes('589.208 righe/s'));
  d.getElementById('pause').click();assert.equal(timers.size,0);d.getElementById('pause').click();assert.equal(timers.size,1);
  run('clear');assert.equal(timers.size,0);assert.equal(d.getElementById('output').textContent,'');
  }finally{w.close();}
