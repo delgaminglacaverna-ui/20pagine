@@ -7,7 +7,7 @@ test('terminal is an isolated simulation with safe commands, working exit and re
  const run=command=>{d.getElementById('command').value=command;d.getElementById('command-form').dispatchEvent(new w.Event('submit',{cancelable:true}));};
  run('<img src=x onerror=alert(1)>');assert(!d.querySelector('img'));assert(d.getElementById('output').textContent.includes('<img'));
  run('clear');assert.equal(d.getElementById('output').textContent,'');run('scan');assert(d.getElementById('output').textContent.includes('100 nodi scacchiera'));
- run('evil.exe');assert(d.getElementById('output').textContent.includes('CONTROLLO SCACCHIERA ACQUISITO'));run('help');assert(d.getElementById('output').textContent.includes('Ambiente di finzione'));
+ run('evil.exe');assert(d.getElementById('output').textContent.includes('CONTROLLO SCACCHIERA ACQUISITO'));assert(d.getElementById('output').textContent.includes('>dir /s'));assert(d.getElementById('output').textContent.includes('Totale file elencati'));run('dir / s');assert(d.getElementById('output').textContent.includes('pawn.dll'));run('help');assert(d.getElementById('output').textContent.includes('Ambiente di finzione'));
  for(const source of ['/manometti','/manometti/'])assert(require('../vercel.json').rewrites.some(r=>r.source===source&&r.destination==='/manometti.html'));
  }finally{w.close();}
 });
