@@ -28,3 +28,5 @@ fs.copyFileSync('secret.html', 'public/secret.html');
 
 // Vercel serves this with HTTP 404 for unknown static routes; do not catch API routes.
 fs.copyFileSync('404.html', 'public/404.html');
+
+fs.copyFileSync('manometti.html', 'public/manometti.html');
