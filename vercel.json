@@ -9,6 +9,14 @@
   },
   "rewrites": [
     {
+      "source": "/manometti",
+      "destination": "/manometti.html"
+    },
+    {
+      "source": "/manometti/",
+      "destination": "/manometti.html"
+    },
+    {
       "source": "/mattone",
       "destination": "/secret.html"
     },

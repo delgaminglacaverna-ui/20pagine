@@ -780,3 +780,10 @@ sito disattiva l'avviso, revoca il pass compiti e torna a `/` (HAI FATTO I COMPI
 Anche la cattura in allenamento torna alla pagina iniziale. La sconfitta RISIO
 mantiene Enphosoweb, disattivando l'avviso prima del redirect. Nessuna modifica
 alle scorciatoie del sistema o ai controlli della LIM per cambiare applicazione.
+
+### /manometti
+Terminale scenografico verde su nero, esplicitamente simulato, con breve sequenza
+di avvio e comandi help/scan/decrypt/compiti/clear. Nessun comando di sistema,
+accesso a file, rete o dispositivi; input reso solo come testo. Pausa disponibile,
+animazione disattivata con reduced motion e collegamento di uscita sempre visibile.
+Pagina separata dal gioco e dal quiz, senza ads o ostacoli alla chiusura.
