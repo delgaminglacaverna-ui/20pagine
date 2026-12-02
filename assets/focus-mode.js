@@ -3,7 +3,9 @@
     const panel = document.createElement('details');
     panel.className = 'focus-mode-settings';
     const summary = document.createElement('summary');
-    summary.textContent = 'Impostazioni schermo';
+    summary.textContent = '⚙';
+    summary.setAttribute('aria-label', 'MANOMETTI');
+    summary.title = 'MANOMETTI';
     const label = document.createElement('label');
     const toggle = document.createElement('input');
     toggle.type = 'checkbox'; toggle.setAttribute('role', 'switch');
@@ -12,7 +14,8 @@
     note.textContent = 'Esc disattiva questa modalità. Il browser può chiedere conferma quando chiudi o lasci la pagina; il messaggio non è personalizzabile.';
     const status = document.createElement('p');
     status.setAttribute('role', 'status');
-    panel.append(summary, label, note, status);
+    const heading = document.createElement('h2'); heading.textContent = 'MANOMETTI';
+    panel.append(summary, heading, label, note, status);
     document.body.append(panel);
     let enabled = false, pending = false;
     function beforeUnload(event) {
@@ -23,6 +26,7 @@
       enabled = false; toggle.checked = false;
       window.removeEventListener('beforeunload', beforeUnload);
     }
+    window.FocusMode = { disable };
     if (!document.documentElement.requestFullscreen || document.fullscreenEnabled === false) {
       toggle.disabled = true;
       status.textContent = 'Schermo intero non disponibile in questo browser o nella finestra di anteprima.';

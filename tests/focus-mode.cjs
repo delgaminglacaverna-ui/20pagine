@@ -20,3 +20,11 @@ test('focus mode defaults off, requires click, survives root remount and disable
 test('fullscreen denial never leaves an exit warning enabled',async()=>{
  const {dom,w,toggle}=await setup(true);try{toggle.checked=true;toggle.dispatchEvent(new w.Event('change'));await flush();assert(!toggle.checked);assert(!blocked(w));}finally{dom.window.close();}
 });
+
+test('MANOMETTI gear is explicitly labelled and internal navigation can suppress warnings',async()=>{
+ const {dom,w,d,toggle}=await setup();try{
+ assert.equal(d.querySelector('summary').getAttribute('aria-label'),'MANOMETTI');
+ assert.equal(d.querySelector('summary').textContent,'⚙');
+ toggle.checked=true;toggle.dispatchEvent(new w.Event('change'));await flush();assert(blocked(w));w.FocusMode.disable();assert(!blocked(w));assert(!toggle.checked);
+ }finally{dom.window.close();}
+});

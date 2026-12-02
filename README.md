@@ -771,3 +771,12 @@ fullscreen; Esc, uscita dal fullscreen e switch spento la rimuovono. Nessun popu
 riapertura, blocco Esc o testo ingannevole. Il browser sceglie il messaggio e può
 non mostrare la conferma (soprattutto su mobile). Se il fullscreen non è supportato
 o è negato dall'iframe di anteprima, lo switch lo segnala senza attivare avvisi.
+
+Il menu fullscreen ora è una rotellina semitrasparente in basso a destra,
+con nome accessibile e titolo **MANOMETTI**. L'opzione interna mantiene il nome
+esplicito “Schermo intero + conferma prima di uscire”. Nessun falso consenso cookie.
+Al termine degli effetti di errore/sconfitta che prima chiudevano la scheda, il
+sito disattiva l'avviso, revoca il pass compiti e torna a `/` (HAI FATTO I COMPITI).
+Anche la cattura in allenamento torna alla pagina iniziale. La sconfitta RISIO
+mantiene Enphosoweb, disattivando l'avviso prima del redirect. Nessuna modifica
+alle scorciatoie del sistema o ai controlli della LIM per cambiare applicazione.
