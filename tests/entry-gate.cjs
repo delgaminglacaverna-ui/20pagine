@@ -104,7 +104,7 @@ test('No and wrong answers exit the site, clean up timers and never grant access
     const h = harness(), result = h.begin();
     if (wrongAnswer) { h.all('entry-yes')[0].click(); h.advance(1000); h.answer(false); }
     else h.all('entry-no')[0].click();
-    assert.equal(await result, false); assert.equal(h.closeCalls, 1); assert.equal(h.destination, 'about:blank');
+    assert.equal(await result, false); assert.equal(h.closeCalls, 0); assert.equal(h.destination, '/');
     assert.equal(h.storage.has('20pagine.chronos.pass.v3'), false); assert.equal(h.timers.size, 0);
   }
 });
@@ -113,7 +113,7 @@ test('one second preview, twelve second limit and no automatic pass on timeout',
   h.advance(999); assert.equal(h.all('entry-choice').length, 0);
   h.advance(1); assert.equal(h.all('entry-choice').length, 4);
   h.advance(11999); assert.equal(h.closeCalls, 0);
-  h.advance(1); assert.equal(await result, false); assert.equal(h.destination, 'about:blank');
+  h.advance(1); assert.equal(await result, false); assert.equal(h.destination, '/');
   assert.equal(h.timers.size, 0);
 });
 test('three correct answers save a browser pass, in Italian and French', async () => {
@@ -265,8 +265,8 @@ test('punishment dismissal preserves the pass, but errors and timeouts revoke it
       h.advance(900);
       assert.equal(h.timers.size, 0);
     }
-    assert.equal(await result, false); assert.equal(h.timers.size, 0); assert.equal(h.closeCalls, ['wrong', 'timeout'].includes(mode) ? 1 : 0);
-    assert.equal(h.destination, ['wrong', 'timeout'].includes(mode) ? 'about:blank' : undefined);
+    assert.equal(await result, false); assert.equal(h.timers.size, 0); assert.equal(h.closeCalls, 0);
+    assert.equal(h.destination, ['wrong', 'timeout'].includes(mode) ? '/' : undefined);
     assert.equal(h.storage.has('20pagine.chronos.pass.v3'), !['wrong', 'timeout'].includes(mode));
     assert.equal(h.storage.get('unrelated'), 'keep');
   }
@@ -311,8 +311,8 @@ test('jumpscare dialogue plays in order then starts automatically in both langua
 test('blocked storage cannot prevent punishment failure from exiting', async () => {
   const h = harness(false, { storageBlocked: true }), result = h.begin({ punishment: true });
   h.advance(17000); h.answer(false); h.advance(900);
-  assert.equal(await result, false); assert.equal(h.closeCalls, 1);
-  assert.equal(h.destination, 'about:blank'); assert.equal(h.timers.size, 0);
+  assert.equal(await result, false); assert.equal(h.closeCalls, 0);
+  assert.equal(h.destination, '/'); assert.equal(h.timers.size, 0);
 });
 test('feedback waits for ended events and locks repeated clicks until audio completes', async () => {
   const h = harness(false, { audioMode: 'allowed' }), result = h.begin();
@@ -331,7 +331,7 @@ test('feedback waits for ended events and locks repeated clicks until audio comp
   assert.equal(h.played.at(-1), '/assets/sounds/Chronos_Clock_Question_Incorrect.mp3.MPEG');
   h.advance(5000); assert.equal(h.closeCalls, 0);
   h.audioClips.at(-1).end();
-  assert.equal(await result, false); assert.equal(h.closeCalls, 1);
+  assert.equal(await result, false); assert.equal(h.closeCalls, 0);
   assert.equal(h.timers.size, 0);
 });
 test('blocked or failed feedback audio does not leave the quiz stuck', async () => {
@@ -343,7 +343,7 @@ test('blocked or failed feedback audio does not leave the quiz stuck', async () 
     h.advance(1000); h.answer(false);
     if (audioMode === 'allowed') h.audioClips.at(-1).error();
     await Promise.resolve();
-    assert.equal(await result, false); assert.equal(h.closeCalls, 1);
+    assert.equal(await result, false); assert.equal(h.closeCalls, 0);
     assert.equal(h.timers.size, 0);
   }
 });
@@ -426,7 +426,7 @@ test('wrong feedback closes at sixty percent rather than waiting for ended', asy
   wrong.duration = 10; wrong.currentTime = 5.9; wrong.events.timeupdate();
   assert.equal(h.closeCalls, 0);
   wrong.currentTime = 6; wrong.events.timeupdate();
-  assert.equal(await result, false); assert.equal(h.closeCalls, 1);
+  assert.equal(await result, false); assert.equal(h.closeCalls, 0);
   assert.equal(h.timers.size, 0);
 });
 test('wrong-answer X marks all three incorrect clocks but leaves the correct one clear', async () => {
@@ -482,8 +482,8 @@ test('15-clock wrong answers and timeouts close immediately without another Chro
     h.advance(17000);
     const big = h.all('entry-big-eye')[0]; assert.equal(big.hidden, true);
     if (timeout) h.advance(12000); else h.answer(false);
-    assert.equal(await result, false); assert.equal(h.closeCalls, 1);
-    assert.equal(h.destination, 'about:blank'); assert.equal(big.hidden, true);
+    assert.equal(await result, false); assert.equal(h.closeCalls, 0);
+    assert.equal(h.destination, '/'); assert.equal(big.hidden, true);
     assert.equal(h.all('entry-failed').length, 0);
     assert.equal(h.played.some(src => src.includes('Incorrect')), false);
     assert.equal(h.timers.size, 0);
@@ -546,8 +546,8 @@ test('practice eyes open one by one, can be closed repeatedly, and catch after f
   assert.equal(h.all('entry-caught').length, 1);
   assert(h.all('entry-card')[0].children.some(node => node.textContent === 'PERCHè è TUTTO BLUE?!?!'));
   h.advance(499); assert.equal(h.closeCalls, 0);
-  h.advance(1); assert.equal(await result, false); assert.equal(h.closeCalls, 1);
-  assert.equal(h.destination, 'about:blank'); assert.equal(h.timers.size, 0);
+  h.advance(1); assert.equal(await result, false); assert.equal(h.closeCalls, 0);
+  assert.equal(h.destination, '/'); assert.equal(h.timers.size, 0);
 });
 test('practice can be aborted during caught message without closing later', async () => {
   const h = harness(), controller = new AbortController();

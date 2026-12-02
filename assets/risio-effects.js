@@ -9,7 +9,7 @@
     const face = document.createElement('img');
     face.src = '/assets/enfosi/smiley.png'; face.alt = 'RISIO ti ha trovato!';
     overlay.appendChild(face); document.body.appendChild(overlay);
-    const timer = root.setTimeout(() => root.location.assign(destination), 900);
+    const timer = root.setTimeout(() => { root.FocusMode?.disable(); root.location.assign(destination); }, 900);
     return () => { root.clearTimeout(timer); overlay.remove(); };
   }
   let partyTimer;

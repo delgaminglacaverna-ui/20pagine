@@ -277,9 +277,9 @@
         function leave() {
           if (closed) return;
           closed = true; cleanup(); resolve(false);
-          try { root.close(); } catch {}
-          // Browsers normally forbid closing tabs not opened by a script.
-          try { if (!root.closed) root.location.replace('about:blank'); } catch { /* denied screen remains */ }
+          root.FocusMode?.disable();
+          try { root.localStorage.removeItem(PASS_KEY); } catch {}
+          root.location.replace('/');
         }
         playSound('Wrong', leave);
       }
@@ -379,8 +379,9 @@
         caughtTimer = root.setTimeout(() => {
           if (closed) return;
           closed = true; cleanup(); resolve(false);
-          try { root.close(); } catch {}
-          try { if (!root.closed) root.location.replace('about:blank'); } catch {}
+          root.FocusMode?.disable();
+          try { root.localStorage.removeItem(PASS_KEY); } catch {}
+          root.location.replace('/');
         }, 500);
       }
       if (practice) {
