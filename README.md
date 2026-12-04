@@ -870,3 +870,11 @@ YouTube restrictions; a visible CD indicates a request, not confirmed playback.
 For dependable audio-only playback, a separately licensed audio file/source is
 needed. No music file is copied or redistributed.
 Music source: https://www.youtube.com/watch?v=IjB1maCfgK4
+
+Latest Verity language/voice update: the chat UI, API errors and character language
+direction are English. Groq Daniel speech runs automatically on each generated
+reply; there is no site-level voice toggle. This supersedes the earlier opt-in
+behavior. Browser autoplay restrictions and OS/tab mute remain under user control;
+the site does not bypass them. No TTS request is made just by loading the page.
+A local brain SVG is used in the chat header and as its tab icon; the character
+portrait remains separate. Automatic speech consumes the account's TTS quota.
