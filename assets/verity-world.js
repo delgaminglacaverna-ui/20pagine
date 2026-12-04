@@ -4,7 +4,7 @@
  const params=new URLSearchParams(location.search);let history=[],busy=false;
  for(const v of variants){const option=document.createElement('option');option.value=v.slug;option.textContent=v.name;select.append(option);}
  select.value=variants.some(v=>v.slug===params.get('variant'))?params.get('variant'):'verity';angry.checked=params.get('mood')==='angry';
- function bubble(text,user=false){const node=document.createElement('div');node.className='bubble'+(user?' user':'');node.textContent=text;log.append(node);log.scrollTop=log.scrollHeight;}
+ function bubble(text,user=false){const node=document.createElement('div');node.className='bubble'+(user?' user':'');node.textContent=text;log.append(node);if(log.scrollTo)log.scrollTo({top:log.scrollHeight,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});else log.scrollTop=log.scrollHeight;}
  function reset(){media.cancel();media.stop();history=[];log.replaceChildren();const v=variants.find(v=>v.slug===select.value);document.title=$('title').textContent=v.name+"'s World";$('avatar').style.filter=v.filter;$('avatar').alt=v.name;$('avatar').src='https://verity-7178.vercel.app/images/verity'+(angry.checked?'-angry':'')+'.webp';document.body.classList.toggle('angry',angry.checked);input.placeholder=angry.checked?'Say something. If you dare.':'Ask something of '+v.name+'…';$('status').textContent='';bubble(angry.checked?'Oh, look who it is. The one who thinks I am boring. What do you want?':'Welcome to my world! Ask me anything, or just say hi.');const url=new URL(location.href);url.searchParams.set('variant',v.slug);url.searchParams.set('mood',angry.checked?'angry':'calm');window.history.replaceState(null,'',url);}
  select.addEventListener('change',reset);angry.addEventListener('change',reset);
  $('chat').addEventListener('submit',async event=>{event.preventDefault();const text=input.value.trim();if(!text||busy)return;
@@ -14,7 +14,7 @@
  media.cancel();
  busy=true;send.disabled=select.disabled=angry.disabled=true;input.value='';bubble(text,true);$('status').textContent='…';
  const candidate=[...history,{role:'user',content:text}].slice(-19);
- try{const response=await fetch('/api/verity-chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({variant:select.value,mood:angry.checked?'angry':'calm',messages:candidate})});const data=await response.json();if(!response.ok)throw Error(data.error||'Chat unavailable.');if(typeof data.text!=='string')throw Error('Invalid response.');history=[...candidate,{role:'assistant',content:data.text}];bubble(data.text);$('status').textContent='';media.speak(data.text);}
+ try{const response=await fetch('/api/verity-chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({variant:select.value,mood:angry.checked?'angry':'calm',messages:candidate})});const data=await response.json();if(!response.ok)throw Error(data.error||'Chat unavailable.');if(typeof data.text!=='string')throw Error('Invalid response.');const playback=await media.prepareSpeech(data.text);history=[...candidate,{role:'assistant',content:data.text}];bubble(data.text);$('status').textContent='';void playback();}
  catch(error){$('status').textContent=error.message;input.value=text;}
  finally{busy=false;send.disabled=select.disabled=angry.disabled=false;input.focus();}
  });reset();
