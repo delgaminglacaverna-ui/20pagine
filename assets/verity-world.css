@@ -4,3 +4,5 @@
 
 #music-player{position:fixed;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none;padding:0;border:0;box-shadow:none}
 header #brain-logo{width:58px;height:50px;margin:0 auto 6px}header #avatar{width:80px;height:80px}#voice-status{display:block;margin-top:6px}
+
+#messages{scrollbar-width:none;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}#messages::-webkit-scrollbar{display:none}.bubble{flex-shrink:0}header{flex-shrink:0}#status:empty{display:none}

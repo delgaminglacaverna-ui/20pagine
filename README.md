@@ -878,3 +878,12 @@ behavior. Browser autoplay restrictions and OS/tab mute remain under user contro
 the site does not bypass them. No TTS request is made just by loading the page.
 A local brain SVG is used in the chat header and as its tab icon; the character
 portrait remains separate. Automatic speech consumes the account's TTS quota.
+
+Latest chat presentation: the brain is now favicon-only; no brain header image,
+Daniel branding/status label or fan-made footer is displayed. Errors still appear
+in the ordinary status line. The conversation scrolls normally by wheel, touch
+or focused keyboard navigation without a visible scrollbar; bubbles do not shrink.
+All TTS chunks for an AI reply are generated before that reply is appended to the
+conversation and playback begins. Generation failure leaves the reply unpublished
+and reports an error; no silent text-only fallback. Music command acknowledgements
+remain immediate, as they control the music player rather than model-generated speech.

@@ -18,30 +18,36 @@
   return parts;
  }
  function create({container,status,avatar,isAngry}){
-  const voiceStatus=document.getElementById('voice-status'),disc=document.getElementById('music-disc');
+  const disc=document.getElementById('music-disc');
   let generation=0,controller=null,audio=null,objectURL=null,finish=null;
   function still(){avatar.classList.remove('speaking');avatar.src='https://verity-7178.vercel.app/images/verity'+(isAngry()?'-angry':'')+'.webp';}
   function release(){if(audio){audio.pause();audio.removeAttribute('src');audio.load();audio=null;}if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null;}finish?.();finish=null;}
   function cancel(){generation++;controller?.abort();controller=null;release();still();}
-  async function speak(text){
-   cancel();const current=generation;
-   voiceStatus.textContent='Daniel · generating audio…';
-   try{
-    for(const part of chunks(text)){
-     if(current!==generation)return;controller=new AbortController();
-     const response=await fetch('/api/verity-speech',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:part}),signal:controller.signal});
-     if(!response.ok){const data=await response.json();throw Error(data.error||'Voice unavailable.');}
-     const blob=await response.blob();if(current!==generation)return;
-     objectURL=URL.createObjectURL(blob);audio=new Audio(objectURL);audio.playbackRate=1.2;
-     const playing=audio;avatar.classList.add('speaking');if(!isAngry())avatar.src='https://verity-7178.vercel.app/images/verity-talking.webp';
-     await new Promise((resolve,reject)=>{finish=resolve;playing.onended=resolve;playing.onerror=()=>reject(Error('Audio playback failed.'));playing.play().catch(()=>reject(Error('Audio blocked by your browser. Allow sound for this site and send another message.')));});
-     if(current!==generation)return;release();
-    }
-    voiceStatus.textContent='Daniel · Groq Orpheus · voice on.';
-   }catch(error){if(current===generation)voiceStatus.textContent=error.message;}
-   finally{if(current===generation){release();still();}}
+  async function prepareSpeech(text){
+   cancel();const current=generation,blobs=[];
+   for(const part of chunks(text)){
+    if(current!==generation)throw new Error('Speech cancelled.');controller=new AbortController();
+    const response=await fetch('/api/verity-speech',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:part}),signal:controller.signal});
+    if(!response.ok){const data=await response.json();throw Error(data.error||'Voice unavailable.');}
+    blobs.push(await response.blob());
+   }
+   if(current!==generation)throw new Error('Speech cancelled.');
+   let used=false;
+   return async function playback(){
+    if(used||current!==generation)return;used=true;
+    try{
+     for(const blob of blobs){
+      if(current!==generation)return;
+      objectURL=URL.createObjectURL(blob);audio=new Audio(objectURL);audio.playbackRate=1.2;
+      const playing=audio;avatar.classList.add('speaking');if(!isAngry())avatar.src='https://verity-7178.vercel.app/images/verity-talking.webp';
+      await new Promise((resolve,reject)=>{finish=resolve;playing.onended=resolve;playing.onerror=()=>reject(Error('Audio playback failed.'));playing.play().catch(()=>reject(Error('Audio blocked by your browser. Allow sound for this site and send another message.')));});
+      if(current!==generation)return;release();
+     }
+    }catch(error){if(current===generation)status.textContent=error.message;}
+    finally{blobs.length=0;if(current===generation){release();still();}}
+   };
   }
-  voiceStatus.textContent='Daniel · Groq Orpheus · voice on by default.';
+  async function speak(text){try{const playback=await prepareSpeech(text);await playback();}catch(error){status.textContent=error.message;}}
   function stop(){container.replaceChildren();container.hidden=true;if(disc){disc.hidden=true;disc.classList.remove('active');}}
   function play(){
    cancel();stop();container.hidden=false;
@@ -51,7 +57,7 @@
   }
   disc?.addEventListener('click',stop);
   root.addEventListener('pagehide',()=>{cancel();stop();});
-  return {speak,cancel,stop,play};
+  return {speak,prepareSpeech,cancel,stop,play};
  }
  root.VerityMedia={intent,chunks,create};
 })(typeof window!=='undefined'?window:globalThis);
