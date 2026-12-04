@@ -827,3 +827,8 @@ The API fails closed without a key, accepts only same-origin JSON requests, boun
 history/output and uses a timeout. Throttling is best-effort per server instance
 (10 requests/minute/IP), not a distributed quota: configure hosting firewall
 rate limits and provider usage limits before exposing it to substantial traffic.
+
+The squish pages now expose only **too boring?**, leading to `/20tooboring`
+with the selected variant. The question “Am I really that boring?” offers
+“Yes” (angry chat) and “No, just exploring” (calm chat), preserving the variant.
+There is no separate “Talk to” link.
