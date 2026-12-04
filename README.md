@@ -839,30 +839,34 @@ No keeps the talking/bouncing face. Styling uses the supplied original dimension
 colors and responsive button arrangement; reduced-motion preferences are respected.
 
 ### Voice and music in Verity's World
-The opt-in voice button uses **Daniel from the browser/device's SpeechSynthesis
-voice inventory**, if installed. This is NOT a verified copy of JE's bundled
-Daniel model: that exact model artifact has not been identified. No replacement
-voice is silently selected if Daniel is missing. Install/enable Daniel in your
-OS where supported; voices, Italian pronunciation and browser availability vary.
-No Fish Audio API or extra server key is used. Browser/OS TTS may process speech
-through the operating system's own services.
-Italian/English play requests (e.g. `metti una canzone`, `play a song`, `play My Gal`)
-open the official My Gal YouTube upload in an on-demand, visible player. It may
-require pressing Play due to browser restrictions; ads, embeds and regional access
-are controlled by YouTube. `ferma la musica`, `stop music`, or the stop button
-remove the player. No music file is copied or redistributed. The player only
-loads after a play request. Ordinary chat still uses Groq; music requests do not.
-Source: https://www.youtube.com/watch?v=IjB1maCfgK4
+Voice now uses **Groq Orpheus Daniel**, via the server-only `/api/verity-speech`
+endpoint and existing `GROQ_API_KEY`. It no longer selects an OS/browser voice.
+Opt-in is required; activating voice sends a short test greeting. Speech text is
+sent to Groq. Account access, terms, quotas and pricing apply independently to
+speech: free chat access does not promise unlimited/free TTS. Orpheus English is
+an English model; Italian pronunciation is not guaranteed. Text chat stays Italian.
+The server fixes model/voice/format, caps requests at 200 characters, validates
+same-origin JSON, sets a timeout and applies best-effort instance-local throttling
+(40 requests/minute/IP). Set provider/hosting quotas for distributed protection.
+Client playback is sequential, cancellable, split at sentence/word boundaries,
+and capped to the first 10 chunks (up to 2000 characters). Audio URLs are revoked.
+No generic browser fallback masks a provider failure.
 
-Voice update: if Daniel is missing, speech now falls back to an available Italian
-voice, then the default/first device voice, with its actual name displayed. If
-voices load asynchronously, the browser's default Italian speech is attempted.
-Enabling voice plays a short test greeting; no voice is represented as JE's exact
-model. The corner vinyl button opens/stops the on-demand music player. Play
-commands also accept `suonami una canzone`, `mettimi un po di musica`, `suona`
-and `play something`. The disc indicates an opened player, not confirmed playback.
-The music popup now has **Nascondi player** and a **Player** reopen control;
-collapsing keeps its iframe intact, while stop destroys it. Actual playback while
-collapsed is subject to YouTube/browser behavior. Device speech now uses rate
-1.22 and pitch 1.35; chat temperature is 1.05 (not a TTS parameter). These do not
-make the device voice identical to JE's model.
+A deeper inspection found two different paths in a public **unofficial port**:
+- LocalTTSBuilder loads `en_US-ryan-medium.onnx` (Piper/Sherpa-ONNX).
+- AiAPI.playEndpointTTS uses `canopylabs/orpheus-v1-english` and a selected voice;
+  VerityVoice includes DANIEL. This identifies that port's cloud path, not a
+  guarantee that every JE release/configuration uses the same voice.
+Sources:
+https://github.com/CarlosDev-max/verity-JE/blob/beta/src/main/java/varmite/verity/entity/LLM/builder/LocalTTSBuilder.java
+https://github.com/CarlosDev-max/verity-JE/blob/beta/src/main/java/varmite/verity/entity/LLM/AiAPI.java
+https://console.groq.com/docs/text-to-speech/orpheus
+
+Music commands such as `metti una canzone`, `suonami una canzone`, `play a song`
+and `play My Gal` create a corner CD and request the official My Gal YouTube embed.
+There is no visible popup or Player button. Clicking the CD stops/removes the
+iframe and the CD. The hidden embed may be blocked/paused by autoplay, browser or
+YouTube restrictions; a visible CD indicates a request, not confirmed playback.
+For dependable audio-only playback, a separately licensed audio file/source is
+needed. No music file is copied or redistributed.
+Music source: https://www.youtube.com/watch?v=IjB1maCfgK4
