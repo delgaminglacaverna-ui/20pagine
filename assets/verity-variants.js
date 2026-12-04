@@ -13,7 +13,7 @@
  ['lobesity','Lobesity','pink','hue-rotate(275deg) saturate(.65)'],
  ['freakity','Freakity','yellow','none'],
  ['eclipsity','Eclipsity','black','grayscale(1) brightness(.22)'],
- ['manipulity','Manipulity','purple','hue-rotate(220deg)'],
+ ['manipulity','Manipulity','purple','hue-rotate(245deg) saturate(1.8) brightness(.85)'],
  ['larpity','Larpity','green','hue-rotate(75deg)'],
  ['calamity','Calamity','orange','hue-rotate(-25deg)'],
  ['godverity','God Verity','white','grayscale(1) brightness(1.8)'],
