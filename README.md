@@ -813,3 +813,17 @@ Aggiornamento `/boring`: accesso diretto senza quiz/pass compiti né caricamento
 di EntryGate. Le altre varianti mantengono il gate. I 15 titoli alternati non
 hanno più il prefisso “Chronos:”. L'occhio di Chronos è il logo nell'header e la
 favicon della scheda; regole classiche e Stockfish invariati.
+
+### Verity's World (Groq)
+`/20veritysworld?variant=curiosity` offers all 21 local variants, with original
+fan-made personalities and calm/angry moods (not the mod's original prompts).
+Each local squish page links to its character's chat. Conversations stay in memory
+and reset when character/mood changes or the page reloads. Messages go to Groq.
+Set **GROQ_API_KEY** privately in the deployment environment; never commit keys.
+Revoke any key previously pasted into a public or shared conversation.
+Optional **GROQ_MODEL** overrides `llama-3.3-70b-versatile`; availability and free
+quotas depend on your Groq account. Redeploy after setting environment variables.
+The API fails closed without a key, accepts only same-origin JSON requests, bounds
+history/output and uses a timeout. Throttling is best-effort per server instance
+(10 requests/minute/IP), not a distributed quota: configure hosting firewall
+rate limits and provider usage limits before exposing it to substantial traffic.

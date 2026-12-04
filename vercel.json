@@ -5,9 +5,20 @@
   "functions": {
     "api/matches.js": {
       "maxDuration": 30
+    },
+    "api/verity-chat.js": {
+      "maxDuration": 30
     }
   },
   "rewrites": [
+    {
+      "source": "/20veritysworld",
+      "destination": "/verity-world.html"
+    },
+    {
+      "source": "/20veritysworld/",
+      "destination": "/verity-world.html"
+    },
     {
       "source": "/manometti",
       "destination": "/manometti.html"
