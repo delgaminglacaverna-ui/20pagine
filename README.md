@@ -787,3 +787,5 @@ di avvio e comandi help/scan/decrypt/compiti/clear. Nessun comando di sistema,
 accesso a file, rete o dispositivi; input reso solo come testo. Pausa disponibile,
 animazione disattivata con reduced motion e collegamento di uscita sempre visibile.
 Pagina separata dal gioco e dal quiz, senza ads o ostacoli alla chiusura.
+
+`/verity` (anche con slash finale) reindirizza a https://verity-7178.vercel.app/ — Squish Verity.

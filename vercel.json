@@ -2316,6 +2316,16 @@
       "source": "/blight/",
       "destination": "https://en.wikipedia.org/wiki/Hell",
       "permanent": false
+    },
+    {
+      "source": "/verity",
+      "destination": "https://verity-7178.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/verity/",
+      "destination": "https://verity-7178.vercel.app/",
+      "permanent": false
     }
   ]
 }
