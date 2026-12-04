@@ -14,7 +14,7 @@
   document.getElementById('question').textContent=yes?"Fine. FINE. Come in then. But don't expect me to be nice.":"Oh! Then have a happy exploration of Verity's world!";
   document.getElementById('choices').hidden=true;
   document.getElementById('transition').hidden=false;
-  timer=setTimeout(()=>location.assign('/20veritysworld?variant='+encodeURIComponent(variant.slug)+(yes?'&mood=angry':'')),5000);
+  timer=setTimeout(()=>location.assign('/20veritysworld?variant='+encodeURIComponent(variant.slug)+(yes?'&mood=angry':'')),3000);
  }
  document.getElementById('yes').addEventListener('click',()=>answer(true));
  document.getElementById('no').addEventListener('click',()=>answer(false));

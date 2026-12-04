@@ -833,7 +833,7 @@ with the selected variant. The question “Am I really that boring?” offers
 “Yes” (angry chat) and “No, just exploring” (calm chat), preserving the variant.
 There is no separate “Talk to” link.
 The too-boring interlude now follows the original public TooBoring component:
-choices disappear, the original reply and transition message appear for 5 seconds,
+choices disappear, the original reply and transition message appear for 3 seconds,
 and Yes changes the face to angry, shakes it and turns the background red.
 No keeps the talking/bouncing face. Styling uses the supplied original dimensions,
 colors and responsive button arrangement; reduced-motion preferences are respected.
