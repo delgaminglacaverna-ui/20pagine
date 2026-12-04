@@ -199,6 +199,174 @@
     {
       "source": "/api/matches/:id",
       "destination": "/api/matches?id=:id"
+    },
+    {
+      "source": "/20verity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20verity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20cruelty",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20cruelty/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20curiosity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20curiosity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20falsity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20falsity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20lovity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20lovity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20moggity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20moggity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20obesity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20obesity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20falbesity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20falbesity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20curiobesity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20curiobesity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20lobesity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20lobesity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20freakity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20freakity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20eclipsity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20eclipsity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20manipulity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20manipulity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20larpity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20larpity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20calamity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20calamity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20godverity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20godverity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20stupidity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20stupidity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20nullity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20nullity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20monstrosity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20monstrosity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20pinkverity",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20pinkverity/",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20veritysbrother",
+      "destination": "/verity.html"
+    },
+    {
+      "source": "/20veritysbrother/",
+      "destination": "/verity.html"
     }
   ],
   "headers": [
@@ -2325,6 +2493,206 @@
     {
       "source": "/verity/",
       "destination": "https://verity-7178.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/cruelty",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/cruelty/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/curiosity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/curiosity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/falsity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/falsity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/lovity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/lovity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/moggity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/moggity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/obesity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/obesity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/falbesity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/falbesity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/curiobesity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/curiobesity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/lobesity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/lobesity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/freakity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/freakity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/eclipsity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/eclipsity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/manipulity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/manipulity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/larpity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/larpity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/calamity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/calamity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/godverity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/godverity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/stupidity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/stupidity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/nullity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/nullity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/monstrosity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/monstrosity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/pinkverity",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/pinkverity/",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/veritysbrother",
+      "destination": "/verity",
+      "permanent": false
+    },
+    {
+      "source": "/veritysbrother/",
+      "destination": "/verity",
       "permanent": false
     }
   ]
