@@ -789,3 +789,22 @@ animazione disattivata con reduced motion e collegamento di uscita sempre visibi
 Pagina separata dal gioco e dal quiz, senza ads o ostacoli alla chiusura.
 
 `/verity` (anche con slash finale) reindirizza a https://verity-7178.vercel.app/ — Squish Verity.
+
+### Local Verity variants
+`/verity` remains the external Squish Verity redirect. `/20verity` serves a local
+adaptation of the VerityGame JavaScript supplied by the user (without the Next.js
+runtime): squash animation, synthesized boing, anger at 15 pokes, 5-second cooldown,
+and return to `/` after five further pokes. The “too boring?” link still targets
+the original site's page; that second game has not been copied.
+
+The 21 named entries in `assets/verity-variants.js` come from
+https://verityminecraft.fandom.com/wiki/Verity_Variants . Bare variant slugs redirect
+to `/verity`; prefixing `20` serves the local game, also with a trailing slash.
+Examples: `/curiosity` → `/verity`, `/20curiosity` green, `/20cruelty` red,
+`/20falsity` blue, `/20lovity` pink, `/20manipulity` purple. Colors are approximate
+CSS filters applied to the face only, not official numeric color specifications;
+these are recolors, not reproductions of each variant's unique expression/shape.
+Nullity uses the black description (the wiki also lists a gray interpretation).
+Stupidity uses a single pink-orange tint, not a two-color character model.
+Face images (normal and angry) still load from verity-7178.vercel.app; this is
+locally served game code, not a fully offline asset bundle. No analytics copied.
