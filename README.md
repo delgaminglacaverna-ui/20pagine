@@ -821,7 +821,7 @@ Each local squish page links to its character's chat. Conversations stay in memo
 and reset when character/mood changes or the page reloads. Messages go to Groq.
 Set **GROQ_API_KEY** privately in the deployment environment; never commit keys.
 Revoke any key previously pasted into a public or shared conversation.
-Optional **GROQ_MODEL** overrides `llama-3.3-70b-versatile`; availability and free
+Optional **GROQ_MODEL** overrides `openai/gpt-oss-120b`; availability and free
 quotas depend on your Groq account. Redeploy after setting environment variables.
 The API fails closed without a key, accepts only same-origin JSON requests, bounds
 history/output and uses a timeout. Throttling is best-effort per server instance
