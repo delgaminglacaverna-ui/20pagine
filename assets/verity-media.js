@@ -47,7 +47,7 @@
    cancel();stop();container.hidden=false;
    if(disc){disc.hidden=false;disc.classList.add('active');}
    const frame=document.createElement('iframe');frame.title='My Gal — YouTube';frame.src='https://www.youtube-nocookie.com/embed/IjB1maCfgK4?autoplay=1';frame.allow='autoplay; encrypted-media';frame.referrerPolicy='strict-origin-when-cross-origin';frame.tabIndex=-1;container.append(frame);
-   status.textContent='My Gal requested. Click the CD to stop it. Playback depends on YouTube and your browser’s autoplay settings.';
+   status.textContent='';
   }
   disc?.addEventListener('click',stop);
   root.addEventListener('pagehide',()=>{cancel();stop();});
