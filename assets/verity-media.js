@@ -5,7 +5,7 @@
   if(/\b(stop|ferma|fermare|spegni|interrompi|basta|pausa|pause)\b/.test(t)&&/\b(musica|canzone|brano|song|music|my gal)\b/.test(t))return 'stop';
   if(/^(stop|ferma|basta|pausa|pause)$/.test(t))return 'stop';
   if(/^(suona|suonami qualcosa|musica|una canzone|my gal|play something|play music|fammi ballare)$/.test(t))return 'play';
-  if(/\b(suona|suonami|suonare|riproduci|riproducimi|riprodurre|metti|mettimi|mettere|avvia|ascoltare|ascoltiamo|sentire|senti|play|start)\b/.test(t)&&/\b(canzone|canzoni|musica|brano|disco|qualcosa|song|music|tune|my gal)\b/.test(t))return 'play';
+  if(/\b(suona|suonami|suonare|riproduci|riproducimi|riprodurre|metti|mettimi|mettere|avvia|ascoltare|ascoltiamo|sentire|senti|play|start|make|create|compose|write|sing|generate|perform|crea|creami|componi|scrivi|canta|cantami|genera)\b/.test(t)&&/\b(canzone|canzoni|musica|brano|disco|qualcosa|song|music|tune|my gal)\b/.test(t))return 'play';
   return null;
  }
  function chunks(text){
