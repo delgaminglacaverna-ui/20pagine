@@ -17,7 +17,7 @@
     'PERFAVORE. CAMBIA. TI PREGO.'
   ];
   let index = 0, timer;
-  const show = () => { document.title = 'Chronos: ' + messages[index]; };
+  const show = () => { document.title = messages[index]; };
   function stop() { if (timer !== undefined) clearInterval(timer); timer = undefined; }
   function start() {
     stop();

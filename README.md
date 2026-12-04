@@ -808,3 +808,8 @@ Nullity uses the black description (the wiki also lists a gray interpretation).
 Stupidity uses a single pink-orange tint, not a two-color character model.
 Face images (normal and angry) still load from verity-7178.vercel.app; this is
 locally served game code, not a fully offline asset bundle. No analytics copied.
+
+Aggiornamento `/boring`: accesso diretto senza quiz/pass compiti né caricamento
+di EntryGate. Le altre varianti mantengono il gate. I 15 titoli alternati non
+hanno più il prefisso “Chronos:”. L'occhio di Chronos è il logo nell'header e la
+favicon della scheda; regole classiche e Stockfish invariati.

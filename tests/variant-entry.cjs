@@ -10,13 +10,14 @@ test('all bundled variants await the homework gate before mounting or joining',a
     }
   }
 });
-test('boring stays hidden and does not import its app until the same gate passes',async()=>{
-  const source=fs.readFileSync('assets/boring-entry.js','utf8').replace("import('/assets/boring.js')",'loadGame()');
-  for(const passed of [false,true]){
-    const container={},game={hidden:true};let resolveGate,loads=0;
-    const c=vm.createContext({document:{getElementById:id=>id==='entry-root'?container:game},EntryGate:{start:()=>new Promise(resolve=>resolveGate=resolve)},loadGame:async()=>loads++});
-    const result=vm.runInContext(source,c);assert.equal(loads,0);assert.equal(game.hidden,true);resolveGate(passed);await result;assert.equal(loads,passed?1:0);assert.equal(game.hidden,!passed);
-  }
+test('boring opens directly without any homework gate',async()=>{
+ const source=fs.readFileSync('assets/boring-entry.js','utf8').replace("import('/assets/boring.js')",'loadGame()');
+ const container={},game={hidden:true};let loads=0;
+ const c=vm.createContext({document:{getElementById:id=>id==='entry-root'?container:game},loadGame:async()=>loads++});
+ await vm.runInContext(source,c);assert.equal(loads,1);assert.equal(game.hidden,false);assert.equal(container.hidden,true);
+ const page=fs.readFileSync('boring.html','utf8');assert(!page.includes('entry-gate'));assert(!source.includes('EntryGate'));
+ assert(page.includes('rel="icon" type="image/png" href="/assets/tabs/chronos-eye.png"'));
+ assert(page.includes('alt="Occhio di Chronos"'));
 });
 test('Chessometry Dash uses mode names and no middle-dot separators',()=>{
   const c=vm.createContext({});vm.runInContext(fs.readFileSync('assets/dash-theme.js','utf8'),c);const text=c.DashTheme.text;
