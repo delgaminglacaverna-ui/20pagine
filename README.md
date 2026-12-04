@@ -837,3 +837,19 @@ choices disappear, the original reply and transition message appear for 3 second
 and Yes changes the face to angry, shakes it and turns the background red.
 No keeps the talking/bouncing face. Styling uses the supplied original dimensions,
 colors and responsive button arrangement; reduced-motion preferences are respected.
+
+### Voice and music in Verity's World
+The opt-in voice button uses **Daniel from the browser/device's SpeechSynthesis
+voice inventory**, if installed. This is NOT a verified copy of JE's bundled
+Daniel model: that exact model artifact has not been identified. No replacement
+voice is silently selected if Daniel is missing. Install/enable Daniel in your
+OS where supported; voices, Italian pronunciation and browser availability vary.
+No Fish Audio API or extra server key is used. Browser/OS TTS may process speech
+through the operating system's own services.
+Italian/English play requests (e.g. `metti una canzone`, `play a song`, `play My Gal`)
+open the official My Gal YouTube upload in an on-demand, visible player. It may
+require pressing Play due to browser restrictions; ads, embeds and regional access
+are controlled by YouTube. `ferma la musica`, `stop music`, or the stop button
+remove the player. No music file is copied or redistributed. The player only
+loads after a play request. Ordinary chat still uses Groq; music requests do not.
+Source: https://www.youtube.com/watch?v=IjB1maCfgK4
