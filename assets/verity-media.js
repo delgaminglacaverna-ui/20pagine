@@ -1,9 +1,10 @@
 // Groq Orpheus Daniel speech and a request-spawned music disc.
 (function(root){
- function intent(text){
+ function intent(text,{hasSong=false}={}){
   const t=text.toLowerCase().replace(/[’']/g,' ').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
   if(/\b(stop|ferma|fermare|spegni|interrompi|basta|pausa|pause)\b/.test(t)&&/\b(musica|canzone|brano|song|music|my gal)\b/.test(t))return 'stop';
   if(/^(stop|ferma|basta|pausa|pause)$/.test(t))return 'stop';
+  if(hasSong&&/^(?:(?:(?:please|can you|could you) )?(?:play|sing|start|replay|restart|put on|suona|riproduci|rimetti)(?: it| that| the song| the music| la canzone| la musica)?(?: again| ancora| di nuovo)?(?: please)?|again|ancora|di nuovo)$/.test(t))return 'play';
   if(/^(suona|suonami qualcosa|musica|una canzone|my gal|play something|play music|fammi ballare)$/.test(t))return 'play';
   if(/\b(suona|suonami|suonare|riproduci|riproducimi|riprodurre|metti|mettimi|mettere|avvia|ascoltare|ascoltiamo|sentire|senti|play|start|make|create|compose|write|sing|generate|perform|crea|creami|componi|scrivi|canta|cantami|genera)\b/.test(t)&&/\b(canzone|canzoni|musica|brano|disco|qualcosa|song|music|tune|my gal)\b/.test(t))return 'play';
   return null;
@@ -27,9 +28,12 @@
    cancel();const current=generation,blobs=[];
    for(const part of chunks(text)){
     if(current!==generation)throw new Error('Speech cancelled.');controller=new AbortController();
+    const requestController=controller;const timeout=setTimeout(()=>requestController.abort(),25000);
+    try{
     const response=await fetch('/api/verity-speech',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:part}),signal:controller.signal});
     if(!response.ok){const data=await response.json();throw Error(data.error||'Voice unavailable.');}
     blobs.push(await response.blob());
+    }finally{clearTimeout(timeout);}
    }
    if(current!==generation)throw new Error('Speech cancelled.');
    let used=false;
