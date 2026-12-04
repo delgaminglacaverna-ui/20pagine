@@ -28,3 +28,9 @@ test('Manipulity uses a deeper saturated purple tint',()=>{
   assert(filter.includes('hue-rotate(245deg)'));assert(filter.includes('saturate(1.8)'));assert(filter.includes('brightness(.85)'));
  }finally{dom.window.close();}
 });
+
+test('too boring replaces direct talk links and preserves the current character',()=>{
+ const {dom,w}=game('20curiosity');try{assert.equal(w.document.querySelector('#boring').getAttribute('href'),'/20tooboring?variant=curiosity');assert(![...w.document.querySelectorAll('a')].some(a=>a.textContent.includes('Talk to')));}finally{dom.window.close();}
+ const question=new JSDOM(fs.readFileSync('verity-boring.html','utf8'),{url:'https://example.org/20tooboring?variant=manipulity',runScripts:'outside-only'});
+ try{question.window.eval(fs.readFileSync('assets/verity-variants.js','utf8'));question.window.eval(fs.readFileSync('assets/verity-boring.js','utf8'));const d=question.window.document;assert.equal(d.querySelector('h1').textContent,'Am I really that boring?');assert.equal(d.querySelector('#yes').getAttribute('href'),'/20veritysworld?variant=manipulity&mood=angry');assert.equal(d.querySelector('#no').getAttribute('href'),'/20veritysworld?variant=manipulity&mood=calm');assert(d.querySelector('img').style.filter.includes('245deg'));}finally{question.window.close();}
+});

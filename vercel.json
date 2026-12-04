@@ -12,6 +12,14 @@
   },
   "rewrites": [
     {
+      "source": "/20tooboring",
+      "destination": "/verity-boring.html"
+    },
+    {
+      "source": "/20tooboring/",
+      "destination": "/verity-boring.html"
+    },
+    {
       "source": "/20veritysworld",
       "destination": "/verity-world.html"
     },
