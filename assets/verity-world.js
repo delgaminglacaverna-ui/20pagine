@@ -10,7 +10,7 @@
  $('chat').addEventListener('submit',async event=>{event.preventDefault();const text=input.value.trim();if(!text||busy)return;
  if(text.toLowerCase()==='aura'){location.assign('https://www.tiktok.com/@ojsthename/video/7675539968789335309');return;}
  const action=window.VerityMedia.intent(text);
- if(action){input.value='';bubble(text,true);const reply=action==='play'?'Ti metto My Gal. Premi Play nel lettore se non parte da sola.':'Va bene, musica fermata.';bubble(reply);history=[...history,{role:'user',content:text},{role:'assistant',content:reply}].slice(-20);if(action==='play')media.play();else{media.stop();media.cancel();}return;}
+ if(action){input.value='';bubble(text,true);const reply=action==='play'?'Ti metto My Gal. Clicca il CD per fermarla.':'Va bene, musica fermata.';bubble(reply);history=[...history,{role:'user',content:text},{role:'assistant',content:reply}].slice(-20);if(action==='play')media.play();else{media.stop();media.cancel();}return;}
  media.cancel();
  busy=true;send.disabled=select.disabled=angry.disabled=true;input.value='';bubble(text,true);$('status').textContent='…';
  const candidate=[...history,{role:'user',content:text}].slice(-19);
