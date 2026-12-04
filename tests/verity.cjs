@@ -20,3 +20,11 @@ test('local Curiosity recolors only the face and follows supplied anger/cooldown
  const cooldown=[...timers.values()].find(t=>t.ms===5000);assert(cooldown);cooldown.fn();assert(!d.body.classList.contains('angry'));assert.equal(d.getElementById('message').textContent,'Phew. Okay, I feel better now.');
  }finally{dom.window.close();}
 });
+
+test('Manipulity uses a deeper saturated purple tint',()=>{
+ const {dom,w}=game('20manipulity');try{
+  assert.equal(w.document.title,'Squish Manipulity');
+  const filter=w.document.getElementById('face').style.filter;
+  assert(filter.includes('hue-rotate(245deg)'));assert(filter.includes('saturate(1.8)'));assert(filter.includes('brightness(.85)'));
+ }finally{dom.window.close();}
+});
