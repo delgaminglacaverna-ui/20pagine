@@ -853,3 +853,11 @@ are controlled by YouTube. `ferma la musica`, `stop music`, or the stop button
 remove the player. No music file is copied or redistributed. The player only
 loads after a play request. Ordinary chat still uses Groq; music requests do not.
 Source: https://www.youtube.com/watch?v=IjB1maCfgK4
+
+Voice update: if Daniel is missing, speech now falls back to an available Italian
+voice, then the default/first device voice, with its actual name displayed. If
+voices load asynchronously, the browser's default Italian speech is attempted.
+Enabling voice plays a short test greeting; no voice is represented as JE's exact
+model. The corner vinyl button opens/stops the on-demand music player. Play
+commands also accept `suonami una canzone`, `mettimi un po di musica`, `suona`
+and `play something`. The disc indicates an opened player, not confirmed playback.
