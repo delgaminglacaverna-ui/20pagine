@@ -861,3 +861,8 @@ Enabling voice plays a short test greeting; no voice is represented as JE's exac
 model. The corner vinyl button opens/stops the on-demand music player. Play
 commands also accept `suonami una canzone`, `mettimi un po di musica`, `suona`
 and `play something`. The disc indicates an opened player, not confirmed playback.
+The music popup now has **Nascondi player** and a **Player** reopen control;
+collapsing keeps its iframe intact, while stop destroys it. Actual playback while
+collapsed is subject to YouTube/browser behavior. Device speech now uses rate
+1.22 and pitch 1.35; chat temperature is 1.05 (not a TTS parameter). These do not
+make the device voice identical to JE's model.

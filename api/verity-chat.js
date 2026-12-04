@@ -22,7 +22,7 @@ module.exports=async(req,res)=>{
  bucket.count++;buckets.set(ip,bucket);
  try{
   const model=process.env.GROQ_MODEL?.trim()||'openai/gpt-oss-120b';
-  const upstream=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{Authorization:`Bearer ${apiKey}`,'Content-Type':'application/json'},body:JSON.stringify({model,messages,max_completion_tokens:2048,temperature:.85,...(model.startsWith('openai/gpt-oss-')?{reasoning_effort:'low'}:{})}),signal:AbortSignal.timeout(20000)});
+  const upstream=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{Authorization:`Bearer ${apiKey}`,'Content-Type':'application/json'},body:JSON.stringify({model,messages,max_completion_tokens:2048,temperature:1.05,...(model.startsWith('openai/gpt-oss-')?{reasoning_effort:'low'}:{})}),signal:AbortSignal.timeout(20000)});
   if(!upstream.ok){
    // Never forward raw provider errors: they may contain request details.
    let error='Groq non è disponibile al momento. Riprova più tardi.',code='PROVIDER_UNAVAILABLE';
