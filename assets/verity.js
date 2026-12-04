@@ -20,5 +20,6 @@
  });
  face.addEventListener('error',()=>{message.textContent='The face image could not load. You can still poke '+variant.name+'.';});
  window.addEventListener('pagehide',()=>{clearTimeout(release);clearTimeout(cooldown);audio?.close?.().catch(()=>{});});
+ const chat=document.createElement('a');chat.href='/20veritysworld?variant='+encodeURIComponent(variant.slug);chat.textContent='Talk to '+variant.name;chat.style.cssText='position:fixed;bottom:60px;left:50%;transform:translateX(-50%);color:inherit';document.body.append(chat);
  render();
 })();

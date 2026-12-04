@@ -32,3 +32,5 @@ fs.copyFileSync('404.html', 'public/404.html');
 fs.copyFileSync('manometti.html', 'public/manometti.html');
 
 fs.copyFileSync('verity.html', 'public/verity.html');
+
+fs.copyFileSync('verity-world.html', 'public/verity-world.html');
