@@ -163,6 +163,8 @@ h4{font-size:16px;font-weight:500;margin:18px 0 6px}
 #stat-init:checked ~ .tabs > label[for="stat-init"]{background:#363636;border-color:#484848;font-weight:500}
 #stat-elite:checked ~ .panels > #stat-elite-p{display:block}
 #stat-elite:checked ~ .tabs > label[for="stat-elite"]{background:#363636;border-color:#484848;font-weight:500}</style>
+<link rel="stylesheet" href="/assets/tarnished-sword/encounter.css">
+<script src="/assets/tarnished-sword/encounter.js" defer></script>
 </head>
 <body class="theme-fandomdesktop-dark">
 <header class="community-header">
@@ -571,5 +573,7 @@ spawns.</p>
   </div>
 </main>
 <footer class="global-footer">Text, images and the navigation list are adapted from The Battle Bricks Wiki under CC-BY-SA.</footer>
+<section class="sword-encounter-launch" aria-label="Sword image and audio"><button id="sword-encounter-open" type="button" aria-haspopup="dialog">Show Sword + play audio (5× gain)</button><p>Loud audio — lower your device volume before playing.</p></section>
+<dialog id="sword-encounter" aria-labelledby="sword-encounter-title"><h2 id="sword-encounter-title">Tarnished Sword</h2><img src="/assets/tarnished-sword/red-sword.png" alt="Tarnished Sword surrounded by a red glow in a dark corridor." width="477" height="512" loading="lazy"><button id="sword-encounter-close" type="button">Stop audio &amp; close</button><p id="sword-encounter-status" role="status"></p></dialog>
 <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6649e06ac960e1b',t:'MTc5NjY1NzkwNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6649e06ac960e1b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
