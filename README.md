@@ -887,3 +887,9 @@ All TTS chunks for an AI reply are generated before that reply is appended to th
 conversation and playback begins. Generation failure leaves the reply unpublished
 and reports an error; no silent text-only fallback. Music command acknowledgements
 remain immediate, as they control the music player rather than model-generated speech.
+
+### Tarnished Sword
+The uploaded `tarnished_sword_rework (2).html` is published unchanged as
+`/tarnished-sword.html`. `/tumore`, `/tumored`, `/tarnish`, `/tarnished`, `/sword`,
+`/tumoredsword`, `/tarnishedsword`, `/tumored-sword` and `/tarnished-sword` all serve
+that page, with or without a trailing slash.
