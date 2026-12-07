@@ -15,6 +15,78 @@
   },
   "rewrites": [
     {
+      "source": "/tumore",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tumore/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tumored",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tumored/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnish",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnish/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnished",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnished/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/sword",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/sword/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tumoredsword",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tumoredsword/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnishedsword",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnishedsword/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tumored-sword",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tumored-sword/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnished-sword",
+      "destination": "/tarnished-sword.html"
+    },
+    {
+      "source": "/tarnished-sword/",
+      "destination": "/tarnished-sword.html"
+    },
+    {
       "source": "/20tooboring",
       "destination": "/verity-boring.html"
     },

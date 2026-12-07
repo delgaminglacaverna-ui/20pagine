@@ -36,3 +36,6 @@ fs.copyFileSync('verity.html', 'public/verity.html');
 fs.copyFileSync('verity-world.html', 'public/verity-world.html');
 
 fs.copyFileSync('verity-boring.html', 'public/verity-boring.html');
+
+// Publish the uploaded standalone page under a URL-safe filename.
+fs.copyFileSync('tarnished_sword_rework (2).html', 'public/tarnished-sword.html');
