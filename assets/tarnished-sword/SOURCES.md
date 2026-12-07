@@ -8,9 +8,19 @@ Source mirror: https://github.com/Boyquotes/kenney-rpg-audio-for-godot/blob/main
 License: CC0 1.0 Universal; full license in `KENNEY-CC0.txt`.
 Original bytes are unmodified. Playback is user-initiated with native volume controls.
 
-`desperation-screams-flow.mp3` combines the existing 1.25x/lower-pitched
-user-provided scream with a procedurally synthesized flowing-liquid bed
-(filtered noise, irregular low bubbles and soft amplitude modulation) representing
-blood flowing from open wounds. No additional external recording is used for
-that layer. Mixed at the scream duration with a peak limiter; existing playback
-gain is unchanged. This is site sound design, not official game audio.
+`desperation-screams-wet.mp3` replaces the rejected procedural wave/noise
+layer with two downloaded CC0 effects mixed under the existing scream:
+
+- `wet-gore-source.ogg`: Paul Wortmann, Fresh Meat, `fresh_meat_008_clean.ogg`.
+  https://opengameart.org/content/fresh-meat
+  Mirror: https://github.com/zuujis-cc0/opengameart-sound-effect/tree/main/fresh-meat
+- `bubbles-source.flac`: Tsorthan Grove, 5 Game SFX, `bubbles.flac`.
+  https://opengameart.org/content/5-game-sfx
+  Mirror: https://github.com/zuujis-cc0/opengameart-sound-effect/tree/main/5-game-sfx
+
+Both downloaded from the CC0 mirror; license in `WET-SFX-CC0.txt`.
+Fresh Meat's included credits are preserved in `FRESH-MEAT-CREDITS.txt`.
+The wet/gurgling layers are filtered and repeated only to fill the scream
+track, at gains 0.45 and 0.22 respectively. The scream remains 1.25x with
+its slightly lower pitch. The mix is peak-limited; playback gain unchanged.
+These are site-added sound-design effects, not official Battle Bricks audio.
