@@ -1,6 +1,6 @@
 (function(){
  const link=document.getElementById('sword-encounter-open'),stopLink=document.getElementById('sword-audio-stop'),status=document.getElementById('sword-encounter-status');
- const audio=new Audio('/assets/tarnished-sword/berserk-1_25x-low.mp3');audio.preload='none';
+ const audio=new Audio('/assets/tarnished-sword/desperation-screams-flow.mp3');audio.preload='none';
  let context,gain,source,run=0;
  function stop(){run++;audio.pause();audio.currentTime=0;context?.suspend().catch(()=>{});stopLink.hidden=true;status.textContent='';}
  async function play(){const current=++run;status.textContent='';stopLink.hidden=false;try{
