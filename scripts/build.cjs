@@ -39,3 +39,9 @@ fs.copyFileSync('verity-boring.html', 'public/verity-boring.html');
 
 // Publish the uploaded standalone page under a URL-safe filename.
 fs.copyFileSync('tarnished_sword_rework (2).html', 'public/tarnished-sword.html');
+
+fs.copyFileSync('compiti.html', 'public/compiti.html');
+// Fail the build if any deployed HTML page bypasses the global homework check.
+for (const file of fs.readdirSync('public').filter(name => name.endsWith('.html'))) {
+ if (!fs.readFileSync('public/' + file, 'utf8').includes('/assets/homework-access.js')) throw Error('Missing homework guard: ' + file);
+}

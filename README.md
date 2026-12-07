@@ -893,3 +893,18 @@ The uploaded `tarnished_sword_rework (2).html` is published unchanged as
 `/tarnished-sword.html`. `/tumore`, `/tumored`, `/tarnish`, `/tarnished`, `/sword`,
 `/tumoredsword`, `/tarnishedsword`, `/tumored-sword` and `/tarnished-sword` all serve
 that page, with or without a trailing slash.
+
+### Global homework entrance (latest override)
+All hosted HTML pages now check the shared 24-hour Chronos pass before content
+is shown, including Boring, Sword, Verity, standalone tools and the 404 page.
+Without a valid pass they go to `/COMPITI?returnTo=...`. Completing the existing
+three-round entrance quiz returns to the same local path, query and hash.
+`/COMPITI` itself is exempt to prevent loops; API and asset requests are not pages
+and remain ungated. Return destinations must be local and cannot point to COMPITI.
+The former Boring no-homework exception is superseded by this rule.
+Existing external and internal redirect aliases first check a short-lived mirrored
+homework cookie; their original destination is preserved once the pass is present.
+The COMPITI page validates the localStorage pass and resynchronizes the cookie for
+visitors with an existing pass. JavaScript and site storage must be enabled.
+This remains a playful client-side quiz, NOT authentication or secure protection:
+localStorage/cookies can be edited. Browser mute, exit and controls are unaffected.

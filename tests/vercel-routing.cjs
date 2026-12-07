@@ -9,7 +9,7 @@ test('Vercel accepts all production rewrites, redirects and headers', () => {
 });
 test('Newell destinations encode literal parentheses instead of declaring routing segments', () => {
   for (const source of ['/teiera','/newell','/tazza']) {
-    const rule = config.redirects.find(rule => rule.source === source);
+    const rule = config.redirects.filter(r=>!r.missing?.some(m=>m.key==='20pagine_homework')).find(rule => rule.source === source);
     assert(rule.destination.includes('%28computer_scientist%29'));
     assert.equal(decodeURIComponent(new URL(rule.destination).pathname), '/wiki/Martin_Newell_(computer_scientist)');
   }
