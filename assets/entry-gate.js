@@ -75,7 +75,7 @@
       if (pass && Number.isFinite(pass.passedAt) && Number.isFinite(pass.expiresAt)
           && pass.expiresAt - pass.passedAt === PASS_DURATION
           && pass.passedAt <= now && pass.expiresAt > now) return true;
-      root.localStorage.removeItem(PASS_KEY);
+      root.localStorage.removeItem(PASS_KEY); root.HomeworkAccess?.clear();
     } catch { /* Storage may be blocked, full or malformed: show the quiz normally. */ }
     return false;
   }
@@ -253,7 +253,7 @@
         phase = 'denied'; cleanup();
         signal?.addEventListener('abort', dismiss, { once: true });
         root.addEventListener('pagehide', cleanup);
-        try { root.localStorage.removeItem(PASS_KEY); } catch {}
+        try { root.localStorage.removeItem(PASS_KEY); root.HomeworkAccess?.clear(); } catch {}
         if (punishment) { leave(); return; }
         root.TabState?.set('enraged');
         heading.textContent = '';
@@ -278,7 +278,7 @@
           if (closed) return;
           closed = true; cleanup(); resolve(false);
           root.FocusMode?.disable();
-          try { root.localStorage.removeItem(PASS_KEY); } catch {}
+          try { root.localStorage.removeItem(PASS_KEY); root.HomeworkAccess?.clear(); } catch {}
           root.location.replace('/');
         }
         playSound('Wrong', leave);
@@ -380,7 +380,7 @@
           if (closed) return;
           closed = true; cleanup(); resolve(false);
           root.FocusMode?.disable();
-          try { root.localStorage.removeItem(PASS_KEY); } catch {}
+          try { root.localStorage.removeItem(PASS_KEY); root.HomeworkAccess?.clear(); } catch {}
           root.location.replace('/');
         }, 500);
       }

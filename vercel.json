@@ -15,6 +15,22 @@
   },
   "rewrites": [
     {
+      "source": "/COMPITI",
+      "destination": "/compiti.html"
+    },
+    {
+      "source": "/COMPITI/",
+      "destination": "/compiti.html"
+    },
+    {
+      "source": "/compiti",
+      "destination": "/compiti.html"
+    },
+    {
+      "source": "/compiti/",
+      "destination": "/compiti.html"
+    },
+    {
       "source": "/tumore",
       "destination": "/tarnished-sword.html"
     },
@@ -517,6 +533,4989 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/gd",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgd",
+      "permanent": false
+    },
+    {
+      "source": "/gd/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgd%2F",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2F",
+      "permanent": false
+    },
+    {
+      "source": "/x-treme",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fx-treme",
+      "permanent": false
+    },
+    {
+      "source": "/x-treme/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fx-treme%2F",
+      "permanent": false
+    },
+    {
+      "source": "/estremo",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Festremo",
+      "permanent": false
+    },
+    {
+      "source": "/estremo/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Festremo%2F",
+      "permanent": false
+    },
+    {
+      "source": "/xtreme",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fxtreme",
+      "permanent": false
+    },
+    {
+      "source": "/xtreme/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fxtreme%2F",
+      "permanent": false
+    },
+    {
+      "source": "/teiera",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fteiera",
+      "permanent": false
+    },
+    {
+      "source": "/teiera/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fteiera%2F",
+      "permanent": false
+    },
+    {
+      "source": "/newell",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fnewell",
+      "permanent": false
+    },
+    {
+      "source": "/newell/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fnewell%2F",
+      "permanent": false
+    },
+    {
+      "source": "/tazza",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftazza",
+      "permanent": false
+    },
+    {
+      "source": "/tazza/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftazza%2F",
+      "permanent": false
+    },
+    {
+      "source": "/tiki",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftiki",
+      "permanent": false
+    },
+    {
+      "source": "/tiki/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftiki%2F",
+      "permanent": false
+    },
+    {
+      "source": "/boi",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fboi",
+      "permanent": false
+    },
+    {
+      "source": "/boi/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fboi%2F",
+      "permanent": false
+    },
+    {
+      "source": "/son",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fson",
+      "permanent": false
+    },
+    {
+      "source": "/son/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fson%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blud",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblud",
+      "permanent": false
+    },
+    {
+      "source": "/blud/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblud%2F",
+      "permanent": false
+    },
+    {
+      "source": "/bludda",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbludda",
+      "permanent": false
+    },
+    {
+      "source": "/bludda/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbludda%2F",
+      "permanent": false
+    },
+    {
+      "source": "/omori",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fomori",
+      "permanent": false
+    },
+    {
+      "source": "/omori/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fomori%2F",
+      "permanent": false
+    },
+    {
+      "source": "/rizz",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frizz",
+      "permanent": false
+    },
+    {
+      "source": "/rizz/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frizz%2F",
+      "permanent": false
+    },
+    {
+      "source": "/tung",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftung",
+      "permanent": false
+    },
+    {
+      "source": "/tung/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftung%2F",
+      "permanent": false
+    },
+    {
+      "source": "/triple t",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftriple%20t",
+      "permanent": false
+    },
+    {
+      "source": "/triple t/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftriple%20t%2F",
+      "permanent": false
+    },
+    {
+      "source": "/triple-t",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftriple-t",
+      "permanent": false
+    },
+    {
+      "source": "/triple-t/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftriple-t%2F",
+      "permanent": false
+    },
+    {
+      "source": "/triplet",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftriplet",
+      "permanent": false
+    },
+    {
+      "source": "/triplet/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftriplet%2F",
+      "permanent": false
+    },
+    {
+      "source": "/ttt",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fttt",
+      "permanent": false
+    },
+    {
+      "source": "/ttt/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fttt%2F",
+      "permanent": false
+    },
+    {
+      "source": "/skibidi",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fskibidi",
+      "permanent": false
+    },
+    {
+      "source": "/skibidi/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fskibidi%2F",
+      "permanent": false
+    },
+    {
+      "source": "/gyatt",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgyatt",
+      "permanent": false
+    },
+    {
+      "source": "/gyatt/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgyatt%2F",
+      "permanent": false
+    },
+    {
+      "source": "/puh",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpuh",
+      "permanent": false
+    },
+    {
+      "source": "/puh/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpuh%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dih",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdih",
+      "permanent": false
+    },
+    {
+      "source": "/dih/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdih%2F",
+      "permanent": false
+    },
+    {
+      "source": "/hawktuah",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhawktuah",
+      "permanent": false
+    },
+    {
+      "source": "/hawktuah/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhawktuah%2F",
+      "permanent": false
+    },
+    {
+      "source": "/rizzler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frizzler",
+      "permanent": false
+    },
+    {
+      "source": "/rizzler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frizzler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/aura",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Faura",
+      "permanent": false
+    },
+    {
+      "source": "/aura/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Faura%2F",
+      "permanent": false
+    },
+    {
+      "source": "/are you",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fare%20you",
+      "permanent": false
+    },
+    {
+      "source": "/are you/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fare%20you%2F",
+      "permanent": false
+    },
+    {
+      "source": "/are-you",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fare-you",
+      "permanent": false
+    },
+    {
+      "source": "/are-you/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fare-you%2F",
+      "permanent": false
+    },
+    {
+      "source": "/areyou",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fareyou",
+      "permanent": false
+    },
+    {
+      "source": "/areyou/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fareyou%2F",
+      "permanent": false
+    },
+    {
+      "source": "/ru",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fru",
+      "permanent": false
+    },
+    {
+      "source": "/ru/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fru%2F",
+      "permanent": false
+    },
+    {
+      "source": "/tree",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftree",
+      "permanent": false
+    },
+    {
+      "source": "/tree/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftree%2F",
+      "permanent": false
+    },
+    {
+      "source": "/penna",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpenna",
+      "permanent": false
+    },
+    {
+      "source": "/penna/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpenna%2F",
+      "permanent": false
+    },
+    {
+      "source": "/pennabic",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpennabic",
+      "permanent": false
+    },
+    {
+      "source": "/pennabic/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpennabic%2F",
+      "permanent": false
+    },
+    {
+      "source": "/bic",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbic",
+      "permanent": false
+    },
+    {
+      "source": "/bic/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbic%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blood",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblood",
+      "permanent": false
+    },
+    {
+      "source": "/blood/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblood%2F",
+      "permanent": false
+    },
+    {
+      "source": "/bloodbath",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbloodbath",
+      "permanent": false
+    },
+    {
+      "source": "/bloodbath/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbloodbath%2F",
+      "permanent": false
+    },
+    {
+      "source": "/golden",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgolden",
+      "permanent": false
+    },
+    {
+      "source": "/golden/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgolden%2F",
+      "permanent": false
+    },
+    {
+      "source": "/glaggle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaggle",
+      "permanent": false
+    },
+    {
+      "source": "/glaggle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaggle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/glaggles",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaggles",
+      "permanent": false
+    },
+    {
+      "source": "/glaggles/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaggles%2F",
+      "permanent": false
+    },
+    {
+      "source": "/enfosi",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenfosi",
+      "permanent": false
+    },
+    {
+      "source": "/enfosi/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenfosi%2F",
+      "permanent": false
+    },
+    {
+      "source": "/enfoso",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenfoso",
+      "permanent": false
+    },
+    {
+      "source": "/enfoso/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenfoso%2F",
+      "permanent": false
+    },
+    {
+      "source": "/enphoso",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenphoso",
+      "permanent": false
+    },
+    {
+      "source": "/enphoso/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenphoso%2F",
+      "permanent": false
+    },
+    {
+      "source": "/enphosian",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenphosian",
+      "permanent": false
+    },
+    {
+      "source": "/enphosian/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenphosian%2F",
+      "permanent": false
+    },
+    {
+      "source": "/glaggleland",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaggleland",
+      "permanent": false
+    },
+    {
+      "source": "/glaggleland/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaggleland%2F",
+      "permanent": false
+    },
+    {
+      "source": "/floopfang",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffloopfang",
+      "permanent": false
+    },
+    {
+      "source": "/floopfang/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffloopfang%2F",
+      "permanent": false
+    },
+    {
+      "source": "/gazo",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgazo",
+      "permanent": false
+    },
+    {
+      "source": "/gazo/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgazo%2F",
+      "permanent": false
+    },
+    {
+      "source": "/giggler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgiggler",
+      "permanent": false
+    },
+    {
+      "source": "/giggler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgiggler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/gloober",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgloober",
+      "permanent": false
+    },
+    {
+      "source": "/gloober/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgloober%2F",
+      "permanent": false
+    },
+    {
+      "source": "/gembo",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgembo",
+      "permanent": false
+    },
+    {
+      "source": "/gembo/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgembo%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cheerer",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcheerer",
+      "permanent": false
+    },
+    {
+      "source": "/cheerer/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcheerer%2F",
+      "permanent": false
+    },
+    {
+      "source": "/gleeber",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgleeber",
+      "permanent": false
+    },
+    {
+      "source": "/gleeber/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgleeber%2F",
+      "permanent": false
+    },
+    {
+      "source": "/glaaber",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaaber",
+      "permanent": false
+    },
+    {
+      "source": "/glaaber/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglaaber%2F",
+      "permanent": false
+    },
+    {
+      "source": "/glogga",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglogga",
+      "permanent": false
+    },
+    {
+      "source": "/glogga/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fglogga%2F",
+      "permanent": false
+    },
+    {
+      "source": "/kruzzit",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fkruzzit",
+      "permanent": false
+    },
+    {
+      "source": "/kruzzit/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fkruzzit%2F",
+      "permanent": false
+    },
+    {
+      "source": "/zorker",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fzorker",
+      "permanent": false
+    },
+    {
+      "source": "/zorker/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fzorker%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blepzo",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblepzo",
+      "permanent": false
+    },
+    {
+      "source": "/blepzo/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblepzo%2F",
+      "permanent": false
+    },
+    {
+      "source": "/yippeeyay",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fyippeeyay",
+      "permanent": false
+    },
+    {
+      "source": "/yippeeyay/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fyippeeyay%2F",
+      "permanent": false
+    },
+    {
+      "source": "/smiley",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fsmiley",
+      "permanent": false
+    },
+    {
+      "source": "/smiley/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fsmiley%2F",
+      "permanent": false
+    },
+    {
+      "source": "/stereo madness",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstereo%20madness",
+      "permanent": false
+    },
+    {
+      "source": "/stereo madness/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstereo%20madness%2F",
+      "permanent": false
+    },
+    {
+      "source": "/stereo-madness",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstereo-madness",
+      "permanent": false
+    },
+    {
+      "source": "/stereo-madness/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstereo-madness%2F",
+      "permanent": false
+    },
+    {
+      "source": "/stereomadness",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstereomadness",
+      "permanent": false
+    },
+    {
+      "source": "/stereomadness/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstereomadness%2F",
+      "permanent": false
+    },
+    {
+      "source": "/back on track",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fback%20on%20track",
+      "permanent": false
+    },
+    {
+      "source": "/back on track/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fback%20on%20track%2F",
+      "permanent": false
+    },
+    {
+      "source": "/back-on-track",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fback-on-track",
+      "permanent": false
+    },
+    {
+      "source": "/back-on-track/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fback-on-track%2F",
+      "permanent": false
+    },
+    {
+      "source": "/backontrack",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbackontrack",
+      "permanent": false
+    },
+    {
+      "source": "/backontrack/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbackontrack%2F",
+      "permanent": false
+    },
+    {
+      "source": "/polargeist",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpolargeist",
+      "permanent": false
+    },
+    {
+      "source": "/polargeist/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpolargeist%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dry out",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdry%20out",
+      "permanent": false
+    },
+    {
+      "source": "/dry out/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdry%20out%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dry-out",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdry-out",
+      "permanent": false
+    },
+    {
+      "source": "/dry-out/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdry-out%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dryout",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdryout",
+      "permanent": false
+    },
+    {
+      "source": "/dryout/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdryout%2F",
+      "permanent": false
+    },
+    {
+      "source": "/base after base",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbase%20after%20base",
+      "permanent": false
+    },
+    {
+      "source": "/base after base/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbase%20after%20base%2F",
+      "permanent": false
+    },
+    {
+      "source": "/base-after-base",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbase-after-base",
+      "permanent": false
+    },
+    {
+      "source": "/base-after-base/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbase-after-base%2F",
+      "permanent": false
+    },
+    {
+      "source": "/baseafterbase",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbaseafterbase",
+      "permanent": false
+    },
+    {
+      "source": "/baseafterbase/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbaseafterbase%2F",
+      "permanent": false
+    },
+    {
+      "source": "/can't let go",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcan%27t%20let%20go",
+      "permanent": false
+    },
+    {
+      "source": "/can't let go/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcan%27t%20let%20go%2F",
+      "permanent": false
+    },
+    {
+      "source": "/can't-let-go",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcan%27t-let-go",
+      "permanent": false
+    },
+    {
+      "source": "/can't-let-go/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcan%27t-let-go%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cantletgo",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcantletgo",
+      "permanent": false
+    },
+    {
+      "source": "/cantletgo/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcantletgo%2F",
+      "permanent": false
+    },
+    {
+      "source": "/jumper",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fjumper",
+      "permanent": false
+    },
+    {
+      "source": "/jumper/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fjumper%2F",
+      "permanent": false
+    },
+    {
+      "source": "/time machine",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftime%20machine",
+      "permanent": false
+    },
+    {
+      "source": "/time machine/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftime%20machine%2F",
+      "permanent": false
+    },
+    {
+      "source": "/time-machine",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftime-machine",
+      "permanent": false
+    },
+    {
+      "source": "/time-machine/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftime-machine%2F",
+      "permanent": false
+    },
+    {
+      "source": "/timemachine",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftimemachine",
+      "permanent": false
+    },
+    {
+      "source": "/timemachine/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftimemachine%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cycles",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcycles",
+      "permanent": false
+    },
+    {
+      "source": "/cycles/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcycles%2F",
+      "permanent": false
+    },
+    {
+      "source": "/xstep",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fxstep",
+      "permanent": false
+    },
+    {
+      "source": "/xstep/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fxstep%2F",
+      "permanent": false
+    },
+    {
+      "source": "/clutterfunk",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fclutterfunk",
+      "permanent": false
+    },
+    {
+      "source": "/clutterfunk/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fclutterfunk%2F",
+      "permanent": false
+    },
+    {
+      "source": "/theory of everything",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory%20of%20everything",
+      "permanent": false
+    },
+    {
+      "source": "/theory of everything/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory%20of%20everything%2F",
+      "permanent": false
+    },
+    {
+      "source": "/theory-of-everything",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory-of-everything",
+      "permanent": false
+    },
+    {
+      "source": "/theory-of-everything/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory-of-everything%2F",
+      "permanent": false
+    },
+    {
+      "source": "/theoryofeverything",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheoryofeverything",
+      "permanent": false
+    },
+    {
+      "source": "/theoryofeverything/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheoryofeverything%2F",
+      "permanent": false
+    },
+    {
+      "source": "/electroman adventures",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectroman%20adventures",
+      "permanent": false
+    },
+    {
+      "source": "/electroman adventures/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectroman%20adventures%2F",
+      "permanent": false
+    },
+    {
+      "source": "/electroman-adventures",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectroman-adventures",
+      "permanent": false
+    },
+    {
+      "source": "/electroman-adventures/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectroman-adventures%2F",
+      "permanent": false
+    },
+    {
+      "source": "/electromanadventures",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectromanadventures",
+      "permanent": false
+    },
+    {
+      "source": "/electromanadventures/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectromanadventures%2F",
+      "permanent": false
+    },
+    {
+      "source": "/clubstep",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fclubstep",
+      "permanent": false
+    },
+    {
+      "source": "/clubstep/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fclubstep%2F",
+      "permanent": false
+    },
+    {
+      "source": "/electrodynamix",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectrodynamix",
+      "permanent": false
+    },
+    {
+      "source": "/electrodynamix/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Felectrodynamix%2F",
+      "permanent": false
+    },
+    {
+      "source": "/hexagon force",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhexagon%20force",
+      "permanent": false
+    },
+    {
+      "source": "/hexagon force/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhexagon%20force%2F",
+      "permanent": false
+    },
+    {
+      "source": "/hexagon-force",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhexagon-force",
+      "permanent": false
+    },
+    {
+      "source": "/hexagon-force/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhexagon-force%2F",
+      "permanent": false
+    },
+    {
+      "source": "/hexagonforce",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhexagonforce",
+      "permanent": false
+    },
+    {
+      "source": "/hexagonforce/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhexagonforce%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blast processing",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblast%20processing",
+      "permanent": false
+    },
+    {
+      "source": "/blast processing/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblast%20processing%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blast-processing",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblast-processing",
+      "permanent": false
+    },
+    {
+      "source": "/blast-processing/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblast-processing%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blastprocessing",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblastprocessing",
+      "permanent": false
+    },
+    {
+      "source": "/blastprocessing/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblastprocessing%2F",
+      "permanent": false
+    },
+    {
+      "source": "/theory of everything 2",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory%20of%20everything%202",
+      "permanent": false
+    },
+    {
+      "source": "/theory of everything 2/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory%20of%20everything%202%2F",
+      "permanent": false
+    },
+    {
+      "source": "/theory-of-everything-2",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory-of-everything-2",
+      "permanent": false
+    },
+    {
+      "source": "/theory-of-everything-2/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheory-of-everything-2%2F",
+      "permanent": false
+    },
+    {
+      "source": "/theoryofeverything2",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheoryofeverything2",
+      "permanent": false
+    },
+    {
+      "source": "/theoryofeverything2/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftheoryofeverything2%2F",
+      "permanent": false
+    },
+    {
+      "source": "/geometrical dominator",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgeometrical%20dominator",
+      "permanent": false
+    },
+    {
+      "source": "/geometrical dominator/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgeometrical%20dominator%2F",
+      "permanent": false
+    },
+    {
+      "source": "/geometrical-dominator",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgeometrical-dominator",
+      "permanent": false
+    },
+    {
+      "source": "/geometrical-dominator/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgeometrical-dominator%2F",
+      "permanent": false
+    },
+    {
+      "source": "/geometricaldominator",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgeometricaldominator",
+      "permanent": false
+    },
+    {
+      "source": "/geometricaldominator/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgeometricaldominator%2F",
+      "permanent": false
+    },
+    {
+      "source": "/deadlocked",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdeadlocked",
+      "permanent": false
+    },
+    {
+      "source": "/deadlocked/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdeadlocked%2F",
+      "permanent": false
+    },
+    {
+      "source": "/fingerdash",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffingerdash",
+      "permanent": false
+    },
+    {
+      "source": "/fingerdash/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffingerdash%2F",
+      "permanent": false
+    },
+    {
+      "source": "/allan",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fallan",
+      "permanent": false
+    },
+    {
+      "source": "/allan/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fallan%2F",
+      "permanent": false
+    },
+    {
+      "source": "/american fatboy",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Famerican%20fatboy",
+      "permanent": false
+    },
+    {
+      "source": "/american fatboy/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Famerican%20fatboy%2F",
+      "permanent": false
+    },
+    {
+      "source": "/american-fatboy",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Famerican-fatboy",
+      "permanent": false
+    },
+    {
+      "source": "/american-fatboy/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Famerican-fatboy%2F",
+      "permanent": false
+    },
+    {
+      "source": "/americanfatboy",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Famericanfatboy",
+      "permanent": false
+    },
+    {
+      "source": "/americanfatboy/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Famericanfatboy%2F",
+      "permanent": false
+    },
+    {
+      "source": "/apostle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fapostle",
+      "permanent": false
+    },
+    {
+      "source": "/apostle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fapostle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/bedridden",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbedridden",
+      "permanent": false
+    },
+    {
+      "source": "/bedridden/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbedridden%2F",
+      "permanent": false
+    },
+    {
+      "source": "/birthday battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbirthday%20battler",
+      "permanent": false
+    },
+    {
+      "source": "/birthday battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbirthday%20battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/birthday-battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbirthday-battler",
+      "permanent": false
+    },
+    {
+      "source": "/birthday-battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbirthday-battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/birthdaybattler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbirthdaybattler",
+      "permanent": false
+    },
+    {
+      "source": "/birthdaybattler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbirthdaybattler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blackmail",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblackmail",
+      "permanent": false
+    },
+    {
+      "source": "/blackmail/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblackmail%2F",
+      "permanent": false
+    },
+    {
+      "source": "/bulldozer",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbulldozer",
+      "permanent": false
+    },
+    {
+      "source": "/bulldozer/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fbulldozer%2F",
+      "permanent": false
+    },
+    {
+      "source": "/captain red",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcaptain%20red",
+      "permanent": false
+    },
+    {
+      "source": "/captain red/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcaptain%20red%2F",
+      "permanent": false
+    },
+    {
+      "source": "/captain-red",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcaptain-red",
+      "permanent": false
+    },
+    {
+      "source": "/captain-red/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcaptain-red%2F",
+      "permanent": false
+    },
+    {
+      "source": "/captainred",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcaptainred",
+      "permanent": false
+    },
+    {
+      "source": "/captainred/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcaptainred%2F",
+      "permanent": false
+    },
+    {
+      "source": "/casual battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual%20battler",
+      "permanent": false
+    },
+    {
+      "source": "/casual battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual%20battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/casual-battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual-battler",
+      "permanent": false
+    },
+    {
+      "source": "/casual-battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual-battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/casualbattler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasualbattler",
+      "permanent": false
+    },
+    {
+      "source": "/casualbattler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasualbattler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/casual challenger",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual%20challenger",
+      "permanent": false
+    },
+    {
+      "source": "/casual challenger/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual%20challenger%2F",
+      "permanent": false
+    },
+    {
+      "source": "/casual-challenger",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual-challenger",
+      "permanent": false
+    },
+    {
+      "source": "/casual-challenger/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasual-challenger%2F",
+      "permanent": false
+    },
+    {
+      "source": "/casualchallenger",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasualchallenger",
+      "permanent": false
+    },
+    {
+      "source": "/casualchallenger/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcasualchallenger%2F",
+      "permanent": false
+    },
+    {
+      "source": "/catalog muffin",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcatalog%20muffin",
+      "permanent": false
+    },
+    {
+      "source": "/catalog muffin/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcatalog%20muffin%2F",
+      "permanent": false
+    },
+    {
+      "source": "/catalog-muffin",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcatalog-muffin",
+      "permanent": false
+    },
+    {
+      "source": "/catalog-muffin/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcatalog-muffin%2F",
+      "permanent": false
+    },
+    {
+      "source": "/catalogmuffin",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcatalogmuffin",
+      "permanent": false
+    },
+    {
+      "source": "/catalogmuffin/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcatalogmuffin%2F",
+      "permanent": false
+    },
+    {
+      "source": "/celebration battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcelebration%20battler",
+      "permanent": false
+    },
+    {
+      "source": "/celebration battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcelebration%20battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/celebration-battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcelebration-battler",
+      "permanent": false
+    },
+    {
+      "source": "/celebration-battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcelebration-battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/celebrationbattler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcelebrationbattler",
+      "permanent": false
+    },
+    {
+      "source": "/celebrationbattler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcelebrationbattler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cesus",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcesus",
+      "permanent": false
+    },
+    {
+      "source": "/cesus/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcesus%2F",
+      "permanent": false
+    },
+    {
+      "source": "/chef sarge",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fchef%20sarge",
+      "permanent": false
+    },
+    {
+      "source": "/chef sarge/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fchef%20sarge%2F",
+      "permanent": false
+    },
+    {
+      "source": "/chef-sarge",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fchef-sarge",
+      "permanent": false
+    },
+    {
+      "source": "/chef-sarge/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fchef-sarge%2F",
+      "permanent": false
+    },
+    {
+      "source": "/chefsarge",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fchefsarge",
+      "permanent": false
+    },
+    {
+      "source": "/chefsarge/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fchefsarge%2F",
+      "permanent": false
+    },
+    {
+      "source": "/crusher",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcrusher",
+      "permanent": false
+    },
+    {
+      "source": "/crusher/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcrusher%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg crocket battle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg%20crocket%20battle",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg crocket battle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg%20crocket%20battle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg-crocket-battle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg-crocket-battle",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg-crocket-battle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg-crocket-battle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cyborgcrocketbattle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborgcrocketbattle",
+      "permanent": false
+    },
+    {
+      "source": "/cyborgcrocketbattle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborgcrocketbattle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg rocket battle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg%20rocket%20battle",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg rocket battle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg%20rocket%20battle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg-rocket-battle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg-rocket-battle",
+      "permanent": false
+    },
+    {
+      "source": "/cyborg-rocket-battle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborg-rocket-battle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cyborgrocketbattle",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborgrocketbattle",
+      "permanent": false
+    },
+    {
+      "source": "/cyborgrocketbattle/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcyborgrocketbattle%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dark pelican",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdark%20pelican",
+      "permanent": false
+    },
+    {
+      "source": "/dark pelican/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdark%20pelican%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dark-pelican",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdark-pelican",
+      "permanent": false
+    },
+    {
+      "source": "/dark-pelican/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdark-pelican%2F",
+      "permanent": false
+    },
+    {
+      "source": "/darkpelican",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdarkpelican",
+      "permanent": false
+    },
+    {
+      "source": "/darkpelican/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdarkpelican%2F",
+      "permanent": false
+    },
+    {
+      "source": "/deathbringer",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdeathbringer",
+      "permanent": false
+    },
+    {
+      "source": "/deathbringer/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdeathbringer%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dj radical",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdj%20radical",
+      "permanent": false
+    },
+    {
+      "source": "/dj radical/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdj%20radical%2F",
+      "permanent": false
+    },
+    {
+      "source": "/dj-radical",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdj-radical",
+      "permanent": false
+    },
+    {
+      "source": "/dj-radical/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdj-radical%2F",
+      "permanent": false
+    },
+    {
+      "source": "/djradical",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdjradical",
+      "permanent": false
+    },
+    {
+      "source": "/djradical/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdjradical%2F",
+      "permanent": false
+    },
+    {
+      "source": "/doctor despair",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoctor%20despair",
+      "permanent": false
+    },
+    {
+      "source": "/doctor despair/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoctor%20despair%2F",
+      "permanent": false
+    },
+    {
+      "source": "/doctor-despair",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoctor-despair",
+      "permanent": false
+    },
+    {
+      "source": "/doctor-despair/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoctor-despair%2F",
+      "permanent": false
+    },
+    {
+      "source": "/doctordespair",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoctordespair",
+      "permanent": false
+    },
+    {
+      "source": "/doctordespair/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoctordespair%2F",
+      "permanent": false
+    },
+    {
+      "source": "/doombringer",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoombringer",
+      "permanent": false
+    },
+    {
+      "source": "/doombringer/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoombringer%2F",
+      "permanent": false
+    },
+    {
+      "source": "/enigma ii battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenigma%20ii%20battler",
+      "permanent": false
+    },
+    {
+      "source": "/enigma ii battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenigma%20ii%20battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/enigma-ii-battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenigma-ii-battler",
+      "permanent": false
+    },
+    {
+      "source": "/enigma-ii-battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenigma-ii-battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/enigmaiibattler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenigmaiibattler",
+      "permanent": false
+    },
+    {
+      "source": "/enigmaiibattler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fenigmaiibattler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/exec",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fexec",
+      "permanent": false
+    },
+    {
+      "source": "/exec/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fexec%2F",
+      "permanent": false
+    },
+    {
+      "source": "/father",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffather",
+      "permanent": false
+    },
+    {
+      "source": "/father/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffather%2F",
+      "permanent": false
+    },
+    {
+      "source": "/funk1d",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffunk1d",
+      "permanent": false
+    },
+    {
+      "source": "/funk1d/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffunk1d%2F",
+      "permanent": false
+    },
+    {
+      "source": "/fusecoil",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffusecoil",
+      "permanent": false
+    },
+    {
+      "source": "/fusecoil/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffusecoil%2F",
+      "permanent": false
+    },
+    {
+      "source": "/gamek1d",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgamek1d",
+      "permanent": false
+    },
+    {
+      "source": "/gamek1d/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgamek1d%2F",
+      "permanent": false
+    },
+    {
+      "source": "/grimace battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgrimace%20battler",
+      "permanent": false
+    },
+    {
+      "source": "/grimace battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgrimace%20battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/grimace-battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgrimace-battler",
+      "permanent": false
+    },
+    {
+      "source": "/grimace-battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgrimace-battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/grimacebattler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgrimacebattler",
+      "permanent": false
+    },
+    {
+      "source": "/grimacebattler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgrimacebattler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/hellfighter",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhellfighter",
+      "permanent": false
+    },
+    {
+      "source": "/hellfighter/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhellfighter%2F",
+      "permanent": false
+    },
+    {
+      "source": "/infernus",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Finfernus",
+      "permanent": false
+    },
+    {
+      "source": "/infernus/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Finfernus%2F",
+      "permanent": false
+    },
+    {
+      "source": "/insecure",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Finsecure",
+      "permanent": false
+    },
+    {
+      "source": "/insecure/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Finsecure%2F",
+      "permanent": false
+    },
+    {
+      "source": "/jetrock",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fjetrock",
+      "permanent": false
+    },
+    {
+      "source": "/jetrock/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fjetrock%2F",
+      "permanent": false
+    },
+    {
+      "source": "/lichen",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flichen",
+      "permanent": false
+    },
+    {
+      "source": "/lichen/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flichen%2F",
+      "permanent": false
+    },
+    {
+      "source": "/martyr",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmartyr",
+      "permanent": false
+    },
+    {
+      "source": "/martyr/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmartyr%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mcdonald battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmcdonald%20battler",
+      "permanent": false
+    },
+    {
+      "source": "/mcdonald battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmcdonald%20battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mcdonald-battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmcdonald-battler",
+      "permanent": false
+    },
+    {
+      "source": "/mcdonald-battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmcdonald-battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mcdonaldbattler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmcdonaldbattler",
+      "permanent": false
+    },
+    {
+      "source": "/mcdonaldbattler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmcdonaldbattler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mister mancer",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmister%20mancer",
+      "permanent": false
+    },
+    {
+      "source": "/mister mancer/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmister%20mancer%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mister-mancer",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmister-mancer",
+      "permanent": false
+    },
+    {
+      "source": "/mister-mancer/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmister-mancer%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mistermancer",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmistermancer",
+      "permanent": false
+    },
+    {
+      "source": "/mistermancer/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmistermancer%2F",
+      "permanent": false
+    },
+    {
+      "source": "/monolith",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmonolith",
+      "permanent": false
+    },
+    {
+      "source": "/monolith/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmonolith%2F",
+      "permanent": false
+    },
+    {
+      "source": "/monsalt",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmonsalt",
+      "permanent": false
+    },
+    {
+      "source": "/monsalt/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmonsalt%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mystery ii battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmystery%20ii%20battler",
+      "permanent": false
+    },
+    {
+      "source": "/mystery ii battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmystery%20ii%20battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mystery-ii-battler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmystery-ii-battler",
+      "permanent": false
+    },
+    {
+      "source": "/mystery-ii-battler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmystery-ii-battler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/mysteryiibattler",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmysteryiibattler",
+      "permanent": false
+    },
+    {
+      "source": "/mysteryiibattler/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmysteryiibattler%2F",
+      "permanent": false
+    },
+    {
+      "source": "/outcast",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Foutcast",
+      "permanent": false
+    },
+    {
+      "source": "/outcast/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Foutcast%2F",
+      "permanent": false
+    },
+    {
+      "source": "/paintmaster",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpaintmaster",
+      "permanent": false
+    },
+    {
+      "source": "/paintmaster/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpaintmaster%2F",
+      "permanent": false
+    },
+    {
+      "source": "/pancake",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancake",
+      "permanent": false
+    },
+    {
+      "source": "/pancake/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancake%2F",
+      "permanent": false
+    },
+    {
+      "source": "/pancake pelican of truth",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancake%20pelican%20of%20truth",
+      "permanent": false
+    },
+    {
+      "source": "/pancake pelican of truth/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancake%20pelican%20of%20truth%2F",
+      "permanent": false
+    },
+    {
+      "source": "/pancake-pelican-of-truth",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancake-pelican-of-truth",
+      "permanent": false
+    },
+    {
+      "source": "/pancake-pelican-of-truth/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancake-pelican-of-truth%2F",
+      "permanent": false
+    },
+    {
+      "source": "/pancakepelicanoftruth",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancakepelicanoftruth",
+      "permanent": false
+    },
+    {
+      "source": "/pancakepelicanoftruth/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpancakepelicanoftruth%2F",
+      "permanent": false
+    },
+    {
+      "source": "/patriot warhead",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpatriot%20warhead",
+      "permanent": false
+    },
+    {
+      "source": "/patriot warhead/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpatriot%20warhead%2F",
+      "permanent": false
+    },
+    {
+      "source": "/patriot-warhead",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpatriot-warhead",
+      "permanent": false
+    },
+    {
+      "source": "/patriot-warhead/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpatriot-warhead%2F",
+      "permanent": false
+    },
+    {
+      "source": "/patriotwarhead",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpatriotwarhead",
+      "permanent": false
+    },
+    {
+      "source": "/patriotwarhead/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpatriotwarhead%2F",
+      "permanent": false
+    },
+    {
+      "source": "/redbeard",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fredbeard",
+      "permanent": false
+    },
+    {
+      "source": "/redbeard/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fredbeard%2F",
+      "permanent": false
+    },
+    {
+      "source": "/reinbo",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Freinbo",
+      "permanent": false
+    },
+    {
+      "source": "/reinbo/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Freinbo%2F",
+      "permanent": false
+    },
+    {
+      "source": "/rockstar radical",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frockstar%20radical",
+      "permanent": false
+    },
+    {
+      "source": "/rockstar radical/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frockstar%20radical%2F",
+      "permanent": false
+    },
+    {
+      "source": "/rockstar-radical",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frockstar-radical",
+      "permanent": false
+    },
+    {
+      "source": "/rockstar-radical/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frockstar-radical%2F",
+      "permanent": false
+    },
+    {
+      "source": "/rockstarradical",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frockstarradical",
+      "permanent": false
+    },
+    {
+      "source": "/rockstarradical/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Frockstarradical%2F",
+      "permanent": false
+    },
+    {
+      "source": "/sargent",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fsargent",
+      "permanent": false
+    },
+    {
+      "source": "/sargent/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fsargent%2F",
+      "permanent": false
+    },
+    {
+      "source": "/scarlet storm",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fscarlet%20storm",
+      "permanent": false
+    },
+    {
+      "source": "/scarlet storm/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fscarlet%20storm%2F",
+      "permanent": false
+    },
+    {
+      "source": "/scarlet-storm",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fscarlet-storm",
+      "permanent": false
+    },
+    {
+      "source": "/scarlet-storm/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fscarlet-storm%2F",
+      "permanent": false
+    },
+    {
+      "source": "/scarletstorm",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fscarletstorm",
+      "permanent": false
+    },
+    {
+      "source": "/scarletstorm/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fscarletstorm%2F",
+      "permanent": false
+    },
+    {
+      "source": "/soulfuse",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fsoulfuse",
+      "permanent": false
+    },
+    {
+      "source": "/soulfuse/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fsoulfuse%2F",
+      "permanent": false
+    },
+    {
+      "source": "/terminator",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fterminator",
+      "permanent": false
+    },
+    {
+      "source": "/terminator/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fterminator%2F",
+      "permanent": false
+    },
+    {
+      "source": "/treachstone",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftreachstone",
+      "permanent": false
+    },
+    {
+      "source": "/treachstone/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ftreachstone%2F",
+      "permanent": false
+    },
+    {
+      "source": "/turking",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fturking",
+      "permanent": false
+    },
+    {
+      "source": "/turking/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fturking%2F",
+      "permanent": false
+    },
+    {
+      "source": "/doomsday muffin",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoomsday%20muffin",
+      "permanent": false
+    },
+    {
+      "source": "/doomsday muffin/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoomsday%20muffin%2F",
+      "permanent": false
+    },
+    {
+      "source": "/doomsday-muffin",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoomsday-muffin",
+      "permanent": false
+    },
+    {
+      "source": "/doomsday-muffin/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fdoomsday-muffin%2F",
+      "permanent": false
+    },
+    {
+      "source": "/hell",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhell",
+      "permanent": false
+    },
+    {
+      "source": "/hell/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fhell%2F",
+      "permanent": false
+    },
+    {
+      "source": "/blight",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblight",
+      "permanent": false
+    },
+    {
+      "source": "/blight/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fblight%2F",
+      "permanent": false
+    },
+    {
+      "source": "/verity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fverity",
+      "permanent": false
+    },
+    {
+      "source": "/verity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fverity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/cruelty",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcruelty",
+      "permanent": false
+    },
+    {
+      "source": "/cruelty/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcruelty%2F",
+      "permanent": false
+    },
+    {
+      "source": "/curiosity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcuriosity",
+      "permanent": false
+    },
+    {
+      "source": "/curiosity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcuriosity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/falsity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffalsity",
+      "permanent": false
+    },
+    {
+      "source": "/falsity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffalsity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/lovity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flovity",
+      "permanent": false
+    },
+    {
+      "source": "/lovity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flovity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/moggity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmoggity",
+      "permanent": false
+    },
+    {
+      "source": "/moggity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmoggity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/obesity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fobesity",
+      "permanent": false
+    },
+    {
+      "source": "/obesity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fobesity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/falbesity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffalbesity",
+      "permanent": false
+    },
+    {
+      "source": "/falbesity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffalbesity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/curiobesity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcuriobesity",
+      "permanent": false
+    },
+    {
+      "source": "/curiobesity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcuriobesity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/lobesity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flobesity",
+      "permanent": false
+    },
+    {
+      "source": "/lobesity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flobesity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/freakity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffreakity",
+      "permanent": false
+    },
+    {
+      "source": "/freakity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Ffreakity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/eclipsity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Feclipsity",
+      "permanent": false
+    },
+    {
+      "source": "/eclipsity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Feclipsity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/manipulity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmanipulity",
+      "permanent": false
+    },
+    {
+      "source": "/manipulity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmanipulity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/larpity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flarpity",
+      "permanent": false
+    },
+    {
+      "source": "/larpity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Flarpity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/calamity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcalamity",
+      "permanent": false
+    },
+    {
+      "source": "/calamity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fcalamity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/godverity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgodverity",
+      "permanent": false
+    },
+    {
+      "source": "/godverity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fgodverity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/stupidity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstupidity",
+      "permanent": false
+    },
+    {
+      "source": "/stupidity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fstupidity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/nullity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fnullity",
+      "permanent": false
+    },
+    {
+      "source": "/nullity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fnullity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/monstrosity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmonstrosity",
+      "permanent": false
+    },
+    {
+      "source": "/monstrosity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fmonstrosity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/pinkverity",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpinkverity",
+      "permanent": false
+    },
+    {
+      "source": "/pinkverity/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fpinkverity%2F",
+      "permanent": false
+    },
+    {
+      "source": "/veritysbrother",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fveritysbrother",
+      "permanent": false
+    },
+    {
+      "source": "/veritysbrother/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "20pagine_homework"
+        }
+      ],
+      "destination": "/COMPITI?returnTo=%2Fveritysbrother%2F",
+      "permanent": false
+    },
     {
       "source": "/gd",
       "destination": "/dash",
