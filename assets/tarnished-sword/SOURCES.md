@@ -24,3 +24,14 @@ The wet/gurgling layers are filtered and repeated only to fill the scream
 track, at gains 0.45 and 0.22 respectively. The scream remains 1.25x with
 its slightly lower pitch. The mix is peak-limited; playback gain unchanged.
 These are site-added sound-design effects, not official Battle Bricks audio.
+
+## Slicing / chain-breaking shared cue
+
+`desperation-slice-leak.wav` mixes the original Kenney knife slice (credit and
+CC0 license retained above) with the user-supplied repository audio
+`leaking-blood-from-the-intestines.mp3`, retrieved from origin/main.
+The slice is 5 semitones lower, net 0.6x speed, boosted by 3.5 before mixing.
+Leak layer gain is 0.65. Both start together; mix lasts to the longer input and
+is peak-limited at 0.95. Output is 44.1kHz stereo PCM16 WAV.
+The same cue is described for an enemy slice and the Desperation chain break.
+The separate scream playback is unchanged.
