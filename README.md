@@ -911,12 +911,15 @@ localStorage/cookies can be edited. Browser mute, exit and controls are unaffect
 
 ### Button chaos and metal routes
 `/button` (also `/button/`) serves a guarded black-button page. The warning
-precedes an explicit user gesture for fullscreen and bounded random
+precedes an explicit user gesture for fullscreen, concurrent looping playback of
+all deployed local MP3/MPEG/WAV/OGG/FLAC assets through gain=2, and bounded random
 advertisements from the existing GD/TBB/ENFOSI pools inside the page (maximum 18; no browser popup windows).
-The page no longer plays any of the local audio files: the fake ads are muted,
-so the button is silent. Escape, leaving fullscreen, and page departure stop
-the experience; neither page ships a stop/silence button. System/browser
-fullscreen policies remain effective. The button page body is exactly 100
+The build generates `/assets/site-audio.json` from the deployed asset tree.
+External Fandom media, YouTube streams and transient server TTS are not local
+files and are not included. Unsupported local formats are reported without
+interrupting the rest. Escape, leaving fullscreen, and page departure stop
+the experience; neither page ships a stop/silence button. System/browser volume
+and fullscreen policies remain effective. The button page body is exactly 100
 lines of `NON CLICCARE` followed by the black button.
 
 Common Italian/English metal aliases (for example `/iron`, `/ferro`, `/steel`,
