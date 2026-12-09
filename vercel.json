@@ -15,6 +15,726 @@
   },
   "rewrites": [
     {
+      "source": "/button",
+      "destination": "/button.html"
+    },
+    {
+      "source": "/button/",
+      "destination": "/button.html"
+    },
+    {
+      "source": "/iron",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/iron/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ferro",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ferro/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/steel",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/steel/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/acciaio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/acciaio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metal",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metal/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metallo",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metallo/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metals",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metals/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metalli",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/metalli/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/gold",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/gold/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/oro",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/oro/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/silver",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/silver/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/argento",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/argento/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/copper",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/copper/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rame",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rame/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bronze",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bronze/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bronzo",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bronzo/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/brass",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/brass/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ottone",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ottone/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/aluminium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/aluminium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/aluminum",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/aluminum/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/alluminio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/alluminio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/titanium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/titanium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/titanio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/titanio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/lead",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/lead/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/piombo",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/piombo/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tin",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tin/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/stagno",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/stagno/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zinc",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zinc/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zinco",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zinco/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/nickel",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/nickel/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/nichel",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/nichel/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cobalt",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cobalt/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cobalto",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cobalto/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/chrome",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/chrome/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/chromium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/chromium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cromo",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cromo/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/platinum",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/platinum/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/platino",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/platino/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/palladium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/palladium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/palladio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/palladio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/mercury",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/mercury/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/mercurio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/mercurio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tungsten",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tungsten/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tungsteno",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tungsteno/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/wolfram",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/wolfram/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/wolframio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/wolframio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/magnesium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/magnesium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/magnesio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/magnesio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/lithium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/lithium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/litio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/litio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/uranium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/uranium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/uranio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/uranio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/plutonium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/plutonium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/plutonio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/plutonio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bismuth",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bismuth/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bismuto",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/bismuto/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/gallium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/gallium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/gallio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/gallio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cadmium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cadmium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cadmio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/cadmio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/manganese",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/manganese/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/vanadium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/vanadium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/vanadio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/vanadio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/osmium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/osmium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/osmio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/osmio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/iridium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/iridium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/iridio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/iridio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rhodium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rhodium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rodio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rodio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ruthenium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ruthenium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rutenio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/rutenio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tantalum",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tantalum/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tantalio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/tantalio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/niobium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/niobium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/niobio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/niobio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zirconium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zirconium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zirconio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/zirconio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/hafnium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/hafnium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/afnio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/afnio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/scandium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/scandium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/scandio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/scandio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/yttrium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/yttrium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ittrio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/ittrio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/sodium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/sodium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/sodio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/sodio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/potassium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/potassium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/potassio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/potassio/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/calcium",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/calcium/",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/calcio",
+      "destination": "/metal.html"
+    },
+    {
+      "source": "/calcio/",
+      "destination": "/metal.html"
+    },
+    {
       "source": "/COMPITI",
       "destination": "/compiti.html"
     },
