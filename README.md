@@ -917,12 +917,14 @@ advertisements from the existing GD/TBB/ENFOSI pools inside the page (maximum 18
 The build generates `/assets/site-audio.json` from the deployed asset tree.
 External Fandom media, YouTube streams and transient server TTS are not local
 files and are not included. Unsupported local formats are reported without
-interrupting the rest. Stop, Escape, leaving fullscreen, and page departure stop
-the experience. System/browser volume and fullscreen policies remain effective.
+interrupting the rest. Escape, leaving fullscreen, and page departure stop
+the experience; neither page ships a stop/silence button. System/browser volume
+and fullscreen policies remain effective. The button page body is exactly 100
+lines of `NON CLICCARE` followed by the black button.
 
 Common Italian/English metal aliases (for example `/iron`, `/ferro`, `/steel`,
 `/acciaio`, `/gold`, `/oro`) serve `ARMA DETECTED GO AWAY`. A bounded synthesized
 alarm starts automatically only if browser autoplay policy already permits it;
-otherwise a page click or Enter unlocks it. The metal page has an animated warning symbol on black and no separate start button. Compact silence/stop and Escape
-controls remain available. This is an explicit route list, not arbitrary word detection.
+otherwise a page click or Enter unlocks it. The metal page has an animated warning symbol on black and no separate start button. Escape and page
+departure stop the alarm; the compact silence/stop button was removed. This is an explicit route list, not arbitrary word detection.
 Both pages preserve the shared `/COMPITI` homework entrance.
