@@ -781,6 +781,19 @@ Anche la cattura in allenamento torna alla pagina iniziale. La sconfitta RISIO
 mantiene Enphosoweb, disattivando l'avviso prima del redirect. Nessuna modifica
 alle scorciatoie del sistema o ai controlli della LIM per cambiare applicazione.
 
+### /bug
+`/bug` (anche `/bug/`) è un visualizzatore locale di file `.cvclk` (personaggi di
+BUG Clicker). Trascina un `.cvclk` o `.json` (o sceglilo con il pulsante): la
+pagina lo legge con `File.text()` interamente sul dispositivo — nessuna fetch,
+nessun upload, nessuna chiamata di rete — e mostra ogni immagine trovata (data URL
+e blocchi base64 PNG/JPEG/GIF/WebP riconosciuti dalle magic bytes) insieme alle
+frasi di testo, ognuna etichettata con il suo percorso JSON. I file protetti
+(esportati dall'app BUG Clicker dalla 1.11.1, immagini crittografate) non
+parsano come JSON e vengono segnalati come apribili solo dall'app: il viewer non
+finge di decodificarli. Pagina `noindex,nofollow`, con il solito ingresso
+`/COMPITI`; build copia `bug.html` in `public/` e lo script vive in
+`assets/bug-viewer.js`.
+
 ### /manometti
 Terminale scenografico verde su nero, esplicitamente simulato, con breve sequenza
 di avvio e comandi help/scan/decrypt/compiti/clear. Nessun comando di sistema,

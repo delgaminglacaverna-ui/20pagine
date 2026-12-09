@@ -15,6 +15,14 @@
   },
   "rewrites": [
     {
+      "source": "/bug",
+      "destination": "/bug.html"
+    },
+    {
+      "source": "/bug/",
+      "destination": "/bug.html"
+    },
+    {
       "source": "/button",
       "destination": "/button.html"
     },
