@@ -913,7 +913,7 @@ localStorage/cookies can be edited. Browser mute, exit and controls are unaffect
 `/button` (also `/button/`) serves a guarded black-button page. The warning
 precedes an explicit user gesture for fullscreen, concurrent looping playback of
 all deployed local MP3/MPEG/WAV/OGG/FLAC assets through gain=2, and bounded random
-fake advertisements inside the page (maximum 45; no browser popup windows).
+advertisements from the existing GD/TBB/ENFOSI pools inside the page (maximum 18; no browser popup windows).
 The build generates `/assets/site-audio.json` from the deployed asset tree.
 External Fandom media, YouTube streams and transient server TTS are not local
 files and are not included. Unsupported local formats are reported without
@@ -923,6 +923,6 @@ the experience. System/browser volume and fullscreen policies remain effective.
 Common Italian/English metal aliases (for example `/iron`, `/ferro`, `/steel`,
 `/acciaio`, `/gold`, `/oro`) serve `ARMA DETECTED GO AWAY`. A bounded synthesized
 alarm starts automatically only if browser autoplay policy already permits it;
-otherwise an explicit start control remains available. The same Stop/Escape
-controls apply. This is an explicit route list, not arbitrary word detection.
+otherwise a page click or Enter unlocks it. The metal page has an animated warning symbol on black and no separate start button. Compact silence/stop and Escape
+controls remain available. This is an explicit route list, not arbitrary word detection.
 Both pages preserve the shared `/COMPITI` homework entrance.

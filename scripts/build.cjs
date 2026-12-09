@@ -51,3 +51,15 @@ fs.writeFileSync('public/assets/site-audio.json', JSON.stringify(audioFiles.sort
 for (const file of fs.readdirSync('public').filter(name => name.endsWith('.html'))) {
  if (!fs.readFileSync('public/' + file, 'utf8').includes('/assets/homework-access.js')) throw Error('Missing homework guard: ' + file);
 }
+
+// Reuse the real media pools from the existing game advertisements.
+const adHtml = fs.readFileSync('index.html', 'utf8');
+const vmAds = require('node:vm');
+const gdAds = JSON.parse(adHtml.match(/const GD_AD_VIDEOS = (\[[^;]+\]);/)[1]);
+const tbbAds = vmAds.runInNewContext('(' + adHtml.match(/n1\s*=\s*(\[[\s\S]*?\])/)[1] + ')');
+const risioAds = vmAds.runInNewContext('(' + adHtml.match(/const ENFOSI_MEDIA = (\[[\s\S]*?\]);/)[1] + ')');
+fs.writeFileSync('public/assets/chaos-ads.json', JSON.stringify([
+ ...gdAds.map(id => ({kind:'youtube',src:id,label:'GD AD'})),
+ ...tbbAds.map(id => ({kind:'youtube',src:id,label:'TBB AD'})),
+ ...risioAds.map(item => ({kind:item.type === 'gif' ? 'image' : 'video',src:item.src,label:'ENFOSI AD'})),
+]));
