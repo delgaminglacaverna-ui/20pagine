@@ -15,19 +15,7 @@
   },
   "rewrites": [
     {
-      "source": "/scary/",
-      "destination": "/spooky.html"
-    },
-    {
-      "source": "/scary",
-      "destination": "/spooky.html"
-    },
-    {
-      "source": "/ned/",
-      "destination": "/spooky.html"
-    },
-    {
-      "source": "/ned",
+      "source": "/neighbor",
       "destination": "/spooky.html"
     },
     {
@@ -35,8 +23,28 @@
       "destination": "/spooky.html"
     },
     {
-      "source": "/neighbor",
+      "source": "/ned",
       "destination": "/spooky.html"
+    },
+    {
+      "source": "/ned/",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/scary",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/scary/",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/bug",
+      "destination": "/bug.html"
+    },
+    {
+      "source": "/bug/",
+      "destination": "/bug.html"
     },
     {
       "source": "/button",

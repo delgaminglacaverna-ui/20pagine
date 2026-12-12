@@ -41,6 +41,7 @@ fs.copyFileSync('verity-boring.html', 'public/verity-boring.html');
 fs.copyFileSync('tarnished_sword_rework (2).html', 'public/tarnished-sword.html');
 
 fs.copyFileSync('compiti.html', 'public/compiti.html');
+fs.copyFileSync('bug.html', 'public/bug.html');
 fs.copyFileSync('button.html', 'public/button.html');
 fs.copyFileSync('metal.html', 'public/metal.html');
 const audioFiles = [];

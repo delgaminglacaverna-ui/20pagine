@@ -781,6 +781,19 @@ Anche la cattura in allenamento torna alla pagina iniziale. La sconfitta RISIO
 mantiene Enphosoweb, disattivando l'avviso prima del redirect. Nessuna modifica
 alle scorciatoie del sistema o ai controlli della LIM per cambiare applicazione.
 
+### /bug
+`/bug` (anche `/bug/`) è un visualizzatore locale di file `.cvclk` (personaggi di
+BUG Clicker). Trascina un `.cvclk` o `.json` (o sceglilo con il pulsante): la
+pagina lo legge con `File.text()` interamente sul dispositivo — nessuna fetch,
+nessun upload, nessuna chiamata di rete — e mostra ogni immagine trovata (data URL
+e blocchi base64 PNG/JPEG/GIF/WebP riconosciuti dalle magic bytes) insieme alle
+frasi di testo, ognuna etichettata con il suo percorso JSON. I file protetti
+(esportati dall'app BUG Clicker dalla 1.11.1, immagini crittografate) non
+parsano come JSON e vengono segnalati come apribili solo dall'app: il viewer non
+finge di decodificarli. Pagina `noindex,nofollow`, con il solito ingresso
+`/COMPITI`; build copia `bug.html` in `public/` e lo script vive in
+`assets/bug-viewer.js`.
+
 ### /manometti
 Terminale scenografico verde su nero, esplicitamente simulato, con breve sequenza
 di avvio e comandi help/scan/decrypt/compiti/clear. Nessun comando di sistema,
@@ -912,17 +925,25 @@ localStorage/cookies can be edited. Browser mute, exit and controls are unaffect
 ### Button chaos and metal routes
 `/button` (also `/button/`) serves a guarded black-button page. The warning
 precedes an explicit user gesture for fullscreen, concurrent looping playback of
-all deployed local MP3/MPEG/WAV/OGG/FLAC assets through gain=2, and bounded random
+all deployed local MP3/MPEG/WAV/OGG/FLAC assets through gain=5, and bounded random
 advertisements from the existing GD/TBB/ENFOSI pools inside the page (maximum 18; no browser popup windows).
 The build generates `/assets/site-audio.json` from the deployed asset tree.
 External Fandom media, YouTube streams and transient server TTS are not local
 files and are not included. Unsupported local formats are reported without
-interrupting the rest. Stop, Escape, leaving fullscreen, and page departure stop
-the experience. System/browser volume and fullscreen policies remain effective.
+interrupting the rest. Escape, leaving fullscreen, and page departure stop
+the experience; neither page ships a stop/silence button. System/browser volume
+and fullscreen policies remain effective. Browsers cannot read the system
+volume, so the gain is a fixed boost instead of an adaptive one: 5× for the
+file loop and 0.55 for the metal alarm (previously 2× and 0.22). The button
+page body is exactly 100
+lines of `NON CLICCARE` followed by the black button.
 
 Common Italian/English metal aliases (for example `/iron`, `/ferro`, `/steel`,
 `/acciaio`, `/gold`, `/oro`) serve `ARMA DETECTED GO AWAY`. A bounded synthesized
 alarm starts automatically only if browser autoplay policy already permits it;
-otherwise a page click or Enter unlocks it. The metal page has an animated warning symbol on black and no separate start button. Compact silence/stop and Escape
-controls remain available. This is an explicit route list, not arbitrary word detection.
+otherwise a page click or Enter unlocks it. The metal page shows a warning
+triangle that hard-flashes red/yellow on black above an unframed
+`ARMA DETECTED GO AWAY` heading, with no extra warning paragraph, no status
+line and no separate start button. Escape and page
+departure stop the alarm; the compact silence/stop button was removed. This is an explicit route list, not arbitrary word detection.
 Both pages preserve the shared `/COMPITI` homework entrance.
