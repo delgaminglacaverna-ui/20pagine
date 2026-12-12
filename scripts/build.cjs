@@ -48,6 +48,7 @@ const audioFiles = [];
 function collectAudio(dir) { for (const file of fs.readdirSync(dir, { withFileTypes: true })) { const path = dir + '/' + file.name; if (file.isDirectory()) collectAudio(path); else if (/\.(mp3|mpeg|wav|ogg|flac)$/i.test(file.name)) audioFiles.push('/' + path.replace(/^public\//, '')); } }
 collectAudio('public/assets');
 fs.writeFileSync('public/assets/site-audio.json', JSON.stringify(audioFiles.sort()));
+fs.copyFileSync('spooky.html', 'public/spooky.html');
 // Fail the build if any deployed HTML page bypasses the global homework check.
 for (const file of fs.readdirSync('public').filter(name => name.endsWith('.html'))) {
  if (!fs.readFileSync('public/' + file, 'utf8').includes('/assets/homework-access.js')) throw Error('Missing homework guard: ' + file);

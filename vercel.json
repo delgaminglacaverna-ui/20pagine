@@ -15,6 +15,30 @@
   },
   "rewrites": [
     {
+      "source": "/neighbor",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/neighbor/",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/ned",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/ned/",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/scary",
+      "destination": "/spooky.html"
+    },
+    {
+      "source": "/scary/",
+      "destination": "/spooky.html"
+    },
+    {
       "source": "/bug",
       "destination": "/bug.html"
     },
