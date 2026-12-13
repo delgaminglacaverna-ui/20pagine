@@ -82,7 +82,7 @@
   function start({ container = document.getElementById('root'), french = false, punishment = false, practice = false, signal } = {}) {
     if (signal?.aborted) return Promise.resolve(false);
     const totalRounds = punishment ? 300 : 3;
-    if (!practice && !punishment && hasPass()) return Promise.resolve(true);
+    if (!practice && !punishment && (root.HomeworkAccess?.isReader?.() || hasPass())) return Promise.resolve(true);
     root.TabState?.set(punishment ? 'enraged' : practice ? 'review' : 'compiti');
     const words = TEXT[french ? 'fr' : 'it'];
     const t = (key, ...values) => {

@@ -947,3 +947,13 @@ triangle that hard-flashes red/yellow on black above an unframed
 line and no separate start button. Escape and page
 departure stop the alarm; the compact silence/stop button was removed. This is an explicit route list, not arbitrary word detection.
 Both pages preserve the shared `/COMPITI` homework entrance.
+
+### Explicit AI/reader homework bypass
+Append `?ai=1` (or `&ai=1` after other query parameters) to any page to skip the
+playful homework entrance for that URL. Example:
+`https://20pagine.vercel.app/tarnished-sword?ai=1`.
+Server-side homework redirect rules exclude this exact query value; the shared
+client guard and bundled normal/French/RISIO/Dash entrance also respect it.
+This does not grant a stored 24-hour pass, identify an AI, disable practice or
+punishment flows, or bypass real API authentication/rate limits. It is public
+and usable by humans as well. Reader guidance is published at `/llms.txt`.
