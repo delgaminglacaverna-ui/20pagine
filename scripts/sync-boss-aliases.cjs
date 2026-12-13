@@ -1,4 +1,4 @@
-// Materialize only missing boss aliases. Never replace a user-assigned route.
+
 const fs = require('node:fs');
 const config = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
 const { bosses } = require('../data/boss-references.json');

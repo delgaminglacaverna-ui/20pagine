@@ -1,4 +1,4 @@
-// Adapted from the public TooBoring component (module 76916).
+
 (()=>{
  const slug=new URLSearchParams(location.search).get('variant');
  const variant=window.VerityVariants.find(v=>v.slug===slug)||window.VerityVariants[0];

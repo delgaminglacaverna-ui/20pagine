@@ -1,4 +1,4 @@
-// Adapted from the VerityGame component supplied by the user; no Next.js runtime required.
+
 (function(){
  const slug=location.pathname.replace(/^\/20/,'').replace(/\/$/,'');
  const variant=window.VerityVariants.find(v=>v.slug===slug)||window.VerityVariants[0];

@@ -1,4 +1,4 @@
-// Main classic levels, in game order. Source: https://geometrydash.wiki.gg/wiki/Geometry_Dash#Levels
+
 (function (root) {
   const rows = [
     ['Stereo Madness','Easy',1,'ForeverBound'],['Back On Track','Easy',2,'DJVI'],

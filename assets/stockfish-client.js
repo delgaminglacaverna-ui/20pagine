@@ -1,4 +1,4 @@
-// Stockfish is run in an isolated single-thread WASM worker, without external requests.
+
 export class StockfishClient {
   constructor() { this.queue = Promise.resolve(); }
   reset() { this.worker?.terminate(); this.worker = null; }

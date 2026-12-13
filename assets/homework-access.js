@@ -1,4 +1,4 @@
-// Shared playful homework pass; not authentication or access security.
+
 (function(root){
  const KEY='20pagine.chronos.pass.v3',DURATION=86400000,COOKIE='20pagine_homework';
  function clear(){try{root.localStorage.removeItem(KEY);}catch{}document.cookie=COOKIE+'=; Path=/; Max-Age=0; SameSite=Lax';}

@@ -1,4 +1,4 @@
-// Daniel from Groq Orpheus, not the browser's unrelated Daniel voice.
+
 const buckets=new Map();
 module.exports=async(req,res)=>{
  res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');

@@ -1,4 +1,4 @@
-/* Decorative variable heartbeat, not a medical reading. Only the trace is visible. */
+
 (function () {
   const canvas=document.getElementById('ecg'),ctx=canvas.getContext('2d');
   const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)');

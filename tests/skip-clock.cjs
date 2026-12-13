@@ -27,7 +27,7 @@ for (const french of [false, true]) {
     assert(fs.existsSync(image.props.src));
     assert.equal(image.props.alt, '');
   }
-  // Catch up after background-tab throttling instead of counting interval ticks.
+
   now = 42000; tick();
   assert.equal(remaining, 0);
   assert.equal(cleared, 1);

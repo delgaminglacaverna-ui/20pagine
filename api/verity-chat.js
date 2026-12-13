@@ -1,5 +1,5 @@
 const {prepare}=require('../lib/verity-chat.cjs');
-// Best-effort per-instance throttling; configure provider spend limits as well.
+
 const buckets=new Map();
 module.exports=async(req,res)=>{
  res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
@@ -24,7 +24,7 @@ module.exports=async(req,res)=>{
   const model=process.env.GROQ_MODEL?.trim()||'openai/gpt-oss-120b';
   const upstream=await fetch('https://api.groq.com/openai/v1/chat/completions',{method:'POST',headers:{Authorization:`Bearer ${apiKey}`,'Content-Type':'application/json'},body:JSON.stringify({model,messages,max_completion_tokens:2048,temperature:1.05,...(model.startsWith('openai/gpt-oss-')?{reasoning_effort:'low'}:{})}),signal:AbortSignal.timeout(20000)});
   if(!upstream.ok){
-   // Never forward raw provider errors: they may contain request details.
+
    let error='Groq is currently unavailable. Try again later.',code='PROVIDER_UNAVAILABLE';
    if(upstream.status===401){error='Groq rejected the API key. Check GROQ_API_KEY on Vercel and redeploy.';code='PROVIDER_AUTH';}
    else if(upstream.status===403){error='Groq denied access. Check the key permissions and Groq account restrictions.';code='PROVIDER_FORBIDDEN';}

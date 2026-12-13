@@ -1,4 +1,4 @@
-/* A playful entrance quiz, not authentication or an anti-cheat mechanism. */
+
 (function (root) {
   const TEXT = {
     it: {
@@ -76,7 +76,7 @@
           && pass.expiresAt - pass.passedAt === PASS_DURATION
           && pass.passedAt <= now && pass.expiresAt > now) return true;
       root.localStorage.removeItem(PASS_KEY); root.HomeworkAccess?.clear();
-    } catch { /* Storage may be blocked, full or malformed: show the quiz normally. */ }
+    } catch {                                                                          }
     return false;
   }
   function start({ container = document.getElementById('root'), french = false, punishment = false, practice = false, signal } = {}) {
@@ -120,7 +120,7 @@
           audio.addEventListener('timeupdate', progress);
           audio.addEventListener('ended', finish, { once: true });
           audio.addEventListener('error', finish, { once: true });
-          // Watchdog only for failed loads/stalled playback, not normal clip duration.
+
           timer = root.setTimeout(finish, 60000);
           const playing = audio.play();
           if (playing?.catch) playing.catch(() => finish());
@@ -258,7 +258,7 @@
         root.TabState?.set('enraged');
         heading.textContent = '';
         clockBox.hidden = true;
-        // Both chess defeat and homework failure use mouths.
+
         screen.className = 'entry-gate entry-failed';
         for (const eye of [...eyes.children, bigEye]) {
           eye.replaceChildren();
@@ -291,7 +291,7 @@
             const passedAt = Date.now();
             root.localStorage.setItem(PASS_KEY, JSON.stringify({ passedAt, expiresAt: passedAt + PASS_DURATION }));
           }
-        } catch { /* Passing still unlocks this page when persistence is unavailable. */ }
+        } catch {                                                                        }
         container.replaceChildren(); resolve(true);
       }
       function choose(index) {
@@ -360,8 +360,8 @@
         for (let frame = 1; frame <= count; frame++) {
           const image = el('img', `entry-${kind}-frame entry-${kind}-frame-${frame}`);
           image.src = `/assets/${folder}/frame-${frame}.webp`; image.alt = '';
-          // Closed frames already have distinct, phased CSS keyframes.
-          // Offsetting them again synchronizes their visibility and causes flicker.
+
+
           if (type !== 'closed') image.style.animationDelay = `${-(frame - 1) * (type === 'mouth' ? .24 : .18)}s`;
           eye.append(image);
         }
@@ -457,7 +457,7 @@
     overlay.setAttribute('aria-label', practice ? (french ? TEXT.fr.review : TEXT.it.review) : french ? TEXT.fr.taunt : TEXT.it.taunt);
     const previousFocus = document.activeElement, overflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden'; document.body.append(overlay);
-    // Native inert prevents keyboard and screen-reader navigation behind the overlay.
+
     const background = document.getElementById('root'), wasInert = background?.inert;
     if (background) background.inert = true;
     const escape = event => {

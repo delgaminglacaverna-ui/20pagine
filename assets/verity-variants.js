@@ -1,5 +1,5 @@
-// Color descriptions: https://verityminecraft.fandom.com/wiki/Verity_Variants
-// CSS approximations, not official color codes. Shapes/faces remain the supplied Verity artwork.
+
+
 (function(root){
  root.VerityVariants = [
  ['verity','Verity','yellow','none'],

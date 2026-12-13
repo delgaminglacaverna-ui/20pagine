@@ -1,7 +1,7 @@
 (function(){
  const audio=document.getElementById('sword-desperation-audio'),status=document.getElementById('sword-encounter-status');
  let context,gain,source;
- // Keep amplification on the native player without intercepting seek/pause/volume.
+
  audio.addEventListener('play',()=>{
   status.textContent='';
   const AudioContext=window.AudioContext||window.webkitAudioContext;

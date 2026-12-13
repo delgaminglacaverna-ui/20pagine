@@ -80,7 +80,7 @@ const Qt = (o, h) => o >= 0 && o < 10 && h >= 0 && h < 10,
   Ge = (o) => String.fromCharCode(97 + ia(o)) + (10 - ca(o)),
   nr = (o) => (10 - parseInt(o.slice(1), 10)) * 10 + (o.charCodeAt(0) - 97),
   cr = [oe, _t, Zt, Vt, Lt, Rt, Vt, Zt, _t, oe];
-// French is a separate local ruleset; reload when switching to reset the game safely.
+
 const RISIO_MODE = /^\/risio\/?$/.test(location.pathname || "");
 const DASH_MODE = /^\/dash\/?$/.test(location.pathname || "");
 const FRENCH_MODE = /^\/french\/?$/.test(location.pathname || "");
@@ -227,7 +227,7 @@ function risioText(text) {
     .replace(/\bbianco\b/g, 'bianco glaggles')
     .replace(/\bnero\b/g, 'nero enfosi');
 }
-// Translate presentation props only, never game identifiers, URLs or notation.
+
 for (const method of ["jsx", "jsxs"]) {
   const render = v[method];
   v[method] = (type, props, key) => {
@@ -377,7 +377,7 @@ class rr {
       f = this.b,
       z = this.turn,
       x = (j, D, M, y, U = 0, H = 0) => {
-        // Castling also moves a rook left, so neither castle is allowed.
+
         if (this.isFrench(z) && (ia(D) < ia(j) || H === 3 || H === 4)) return;
         b.push({ from: j, to: D, piece: M, captured: y, promo: U, flag: H });
       };
@@ -644,8 +644,8 @@ function fr(o) {
 function $f(o) {
   o.sort((h, b) => fr(b) - fr(h));
 }
-// Counts include the real game history and the current search branch.
-// Always restore them: sibling variations must not share imaginary repetitions.
+
+
 function searchPosition(pos, state, evaluate) {
   const key = pos.key(), count = state.repetitions.get(key) || 0;
   if (count >= 2) return 0;
@@ -738,8 +738,8 @@ function sr(o, h, b = 7e3, history = [o.key()]) {
     const k = [];
     for (const L of x) {
       o.make(L);
-      // Prefer fresh positions when the tactical scores are similar. A draw
-      // remains preferable to a significant loss; mating scores dominate.
+
+
       const visits = z.repetitions.get(o.key()) || 0,
         penalty = Math.min(visits, 2) * 35,
         q = -gr(o, y - 1, -1e9, -U - penalty, 1, z) - penalty;
@@ -761,7 +761,7 @@ function sr(o, h, b = 7e3, history = [o.key()]) {
   return { move: j, score: D, nodes: z.nodes, ms: Date.now() - f, depth: M };
 }
 const Jh = { 1: "♟︎", 2: "♞︎", 3: "♝︎", 4: "♜︎", 5: "♛︎", 6: "♚︎", 7: "X" };
-// A bundled monochrome font avoids platform-specific emoji chess glyphs.
+
 function Ff({ code: o, size: h, variant }) {
   const b = Math.abs(o),
     f = o > 0,
@@ -818,14 +818,14 @@ function Ff({ code: o, size: h, variant }) {
     ] : Jh[b],
   });
 }
-// Older interactive-whiteboard browsers may not support container query units.
-// Measure the actual board instead, including when fullscreen/layout changes.
+
+
 function watchBoardSize(element) {
   if (!element) return;
   const update = () => {
     const width = element.clientWidth;
     if (!width) return;
-    // aspect-ratio is unsupported on many embedded whiteboard browsers.
+
     element.style.height = `${element.offsetWidth || width}px`;
     element.style.setProperty("--chess-piece-size", `${width * 0.086}px`);
     element.style.setProperty("--chess-coordinate-size", `${width * 0.017}px`);
@@ -1458,7 +1458,7 @@ function a1() {
       Iu(o, m, !0);
       delete o.notes[o.notes.length - 1].review;
     }
-    // Reviews stay in this browser and belong only to the authenticated player's color.
+
     for (let i = o.notes.length - 1; i >= 0; i--) {
       if (Math.sign(R.hist[i].move.piece) !== st.color) {
         delete o.notes[i].review;
@@ -1633,7 +1633,7 @@ function a1() {
         delete note.review.pending;
         Object.assign(note.review, result, theoryReview || {});
         if (o.notes.some(entry => entry.review === note.review)) f();
-        // Online uses local, retrospective commentary only: no PV/API advice is shared.
+
         if (!online && !theoryReview && (z !== "pvc" || move.piece > 0) && !result.unavailable && o.notes.some(entry => entry.review === note.review)) window.MoveCoach.explain(moves, FRENCH_MODE, result, explanation => {
           if (explanation) Object.assign(note.review, explanation);
           if (o.notes.some(entry => entry.review === note.review)) f();
@@ -2853,7 +2853,7 @@ enterSite();
       .french-piece > span { position: absolute; pointer-events: none; font-family: sans-serif;
         font-weight: 700; -webkit-text-stroke: 0; text-shadow: none; line-height: 1;
         -webkit-text-fill-color: currentColor; }
-      /* Draw the cigarette without an emoji, which can include its own smoke. */
+
       .french-cigarette { width: .32em; height: .065em; right: -.08em; top: 27%;
         border: 1px solid #64748b; border-radius: .015em;
         background: linear-gradient(to right, #d69a51 0 28%, #fff 28% 90%, #ef5b28 90%);

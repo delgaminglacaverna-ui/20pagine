@@ -1,4 +1,4 @@
-// Boring opens directly: no homework gate in this variant.
+
 (async function () {
   const container = document.getElementById('entry-root');
   const game = document.getElementById('boring-game');

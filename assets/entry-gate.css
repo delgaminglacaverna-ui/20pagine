@@ -27,14 +27,14 @@
 .entry-choices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; min-height: 140px; }
 .entry-card .entry-choice { display: grid; justify-items: center; gap: 6px; padding: 10px 4px; }
 .entry-choice .entry-clock { width: min(100%, 100px); } .entry-answer-letter { font-weight: 800; }
-/* Explicit thirds: all three drawings get 200ms, with no blank gaps. */
+
 @keyframes entry-clock-frame-1 { 0% { opacity: 1; } 33.333% { opacity: 0; } }
 @keyframes entry-clock-frame-2 { 0% { opacity: 0; } 33.333% { opacity: 1; } 66.666% { opacity: 0; } }
 @keyframes entry-clock-frame-3 { 0% { opacity: 0; } 66.666% { opacity: 1; } 100% { opacity: 0; } }
 @media (max-width: 420px) { .entry-equation { gap: 4px; } .entry-equation .entry-clock { width: clamp(72px, 24vw, 100px); } .entry-plus { font-size: 18px; } .entry-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .entry-clock-face { animation: none; opacity: 0; } .entry-clock-face-1 { opacity: 1; } }
 
-/* Decorative background only: never covers controls or intercepts touches. */
+
 .entry-eyes { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
 .entry-eye { position: absolute; width: clamp(110px, 19vw, 260px); aspect-ratio: 1;
   opacity: .26; mix-blend-mode: screen; transform: translate(-50%, -50%); }
@@ -67,7 +67,7 @@
   .entry-punishment .entry-card { padding: 16px; }
 }
 
-/* A single zoom, without flashing; retain the dialogue for reduced motion. */
+
 .entry-jumpscare .entry-big-eye { width: min(85vw, 560px); margin: -30px auto; animation: entry-eye-scare 650ms cubic-bezier(.12,.85,.25,1) both; }
 .entry-jumpscare h1 { white-space: pre-line; color: #ffb0a3; text-shadow: 0 2px 20px #a31515; }
 @keyframes entry-eye-scare { from { transform: scale(.08) rotate(-12deg); } 65% { transform: scale(1.12) rotate(3deg); } to { transform: scale(1) rotate(0); } }
