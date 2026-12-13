@@ -65,3 +65,5 @@ fs.writeFileSync('public/assets/chaos-ads.json', JSON.stringify([
  ...tbbAds.map(id => ({kind:'youtube',src:id,label:'TBB AD'})),
  ...risioAds.map(item => ({kind:item.type === 'gif' ? 'image' : 'video',src:item.src,label:'ENFOSI AD'})),
 ]));
+
+fs.copyFileSync('llms.txt', 'public/llms.txt');

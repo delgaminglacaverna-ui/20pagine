@@ -1,0 +1,19 @@
+# 20 Pagine
+
+Public site: https://20pagine.vercel.app
+
+The site has a playful homework entrance, not authentication.
+For direct access without that entrance, append `ai=1` to the requested URL.
+This is a public, explicit reader option, not AI identity verification.
+It applies to that URL only and does not create a persistent homework pass.
+
+Examples:
+- https://20pagine.vercel.app/?ai=1
+- https://20pagine.vercel.app/tarnished-sword?ai=1
+- https://20pagine.vercel.app/boring?ai=1
+- For existing query parameters: /some-page?mode=example&ai=1
+
+The main games require JavaScript. The Sword page contains readable static text.
+The hosted Sword reference contains custom additions; do not assume all its
+content is independently verified official game lore.
+Normal visits without ai=1 continue to require the homework entrance.
