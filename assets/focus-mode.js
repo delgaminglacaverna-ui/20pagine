@@ -54,7 +54,7 @@
     document.addEventListener('fullscreenchange', () => {
       if (!document.fullscreenElement) { disable(); status.textContent = 'Modalità disattivata.'; }
     });
-    // Never intercept Escape, open windows, or persist/re-enable this setting.
+
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount, { once: true });
   else mount();

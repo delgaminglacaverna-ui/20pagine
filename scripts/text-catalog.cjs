@@ -11,7 +11,7 @@ function catalog(html) {
     else if (node.type === 'ConditionalExpression') { collect(node.consequent); collect(node.alternate); }
     else if (node.type === 'ArrayExpression') node.elements.forEach(collect);
     else if (node.type === 'LogicalExpression') collect(node.right);
-    // Object/call subtrees are visited separately, to exclude classes, IDs and URLs.
+
   }
   function walk(node) {
     if (!node || typeof node !== 'object') return;

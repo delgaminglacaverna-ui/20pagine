@@ -11,7 +11,7 @@ for (const french of [false, true]) {
   assert(baseline.move);
   assert.equal(pos.key(), key);
   assert.equal(pos.hist.length, 0);
-  // All alternatives would complete a threefold repetition, except the best move.
+
   const history = [key];
   for (const move of pos.legalMoves()) {
     if (move.from === baseline.move.from && move.to === baseline.move.to) continue;

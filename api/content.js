@@ -7,7 +7,7 @@ module.exports = async (req, res) => {
     const { data } = await readContent(createRedis());
     return res.status(200).json(data);
   } catch {
-    // The original copy is always usable when Redis is not configured/available.
+
     return res.status(503).json({ error: 'Testi personalizzati non disponibili.', overrides: {} });
   }
 };

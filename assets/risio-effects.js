@@ -1,4 +1,4 @@
-/* Effects live outside the animated React root so fixed coordinates stay viewport-relative. */
+
 (function (root) {
   'use strict';
   const destination = 'https://sites.google.com/view/enphosoweb?pli=1&authuser=0';
@@ -15,7 +15,7 @@
   let partyTimer;
   function move(move) {
     if (!/^\/risio\/?$/.test(root.location.pathname)) return;
-    // Only live moves call this: loading openings, undo and redo stay silent.
+
     if (move.flag !== 3 && move.flag !== 4) return;
     document.querySelector('.risio-castle-party')?.remove();
     root.clearTimeout(partyTimer);

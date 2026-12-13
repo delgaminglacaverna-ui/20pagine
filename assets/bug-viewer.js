@@ -1,4 +1,4 @@
-// Local .cvclk inspector: the chosen file is read with FileReader only and never uploaded.
+
 (function(){
  const drop=document.getElementById('drop'),input=document.getElementById('file'),status=document.getElementById('status'),meta=document.getElementById('meta'),report=document.getElementById('report'),images=document.getElementById('images'),lines=document.getElementById('lines'),imagesTitle=document.getElementById('images-title'),linesTitle=document.getElementById('lines-title');
  const MAGIC=[{magic:[137,80,78,71],mime:'image/png'},{magic:[255,216,255],mime:'image/jpeg'},{magic:[71,73,70,56],mime:'image/gif'}];

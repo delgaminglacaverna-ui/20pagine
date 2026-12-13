@@ -16,7 +16,7 @@ for (const french of [false, true]) {
     assert(moves.length > 0);
     assert.equal(moves.some(m => m.to % 10 < m.from % 10), !french);
   }
-  // Every piece, isolated: attacks and generated moves must agree on direction.
+
   for (let piece = 1; piece <= 7; piece++) {
     game.b.fill(0);
     game.b[44] = piece;

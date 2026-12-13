@@ -40,7 +40,7 @@ test('three clock clicks switch the ad, start local music and replace YouTube me
   tree = render();
   assert(!nodes(tree).some(node => /musica/.test(node.props?.['aria-label'] || '')));
   await Promise.resolve(); tree = render();
-  assert.equal(plays, 0); // effects are tested separately; no manual audio control
+  assert.equal(plays, 0);
   assert(nodes(tree).some(node => node.props?.children === 'ENFOSI AD'));
   assert.equal(nodes(tree).find(node => node.props?.onClockTap).props.remaining, 2.5);
   const video = nodes(tree).find(node => node.type === 'video');

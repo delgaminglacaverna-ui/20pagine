@@ -26,7 +26,7 @@ fs.copyFileSync('mortis.html', 'public/mortis.html');
 
 fs.copyFileSync('secret.html', 'public/secret.html');
 
-// Vercel serves this with HTTP 404 for unknown static routes; do not catch API routes.
+
 fs.copyFileSync('404.html', 'public/404.html');
 
 fs.copyFileSync('manometti.html', 'public/manometti.html');
@@ -37,7 +37,7 @@ fs.copyFileSync('verity-world.html', 'public/verity-world.html');
 
 fs.copyFileSync('verity-boring.html', 'public/verity-boring.html');
 
-// Publish the uploaded standalone page under a URL-safe filename.
+
 fs.copyFileSync('tarnished_sword_rework (2).html', 'public/tarnished-sword.html');
 
 fs.copyFileSync('compiti.html', 'public/compiti.html');
@@ -49,12 +49,12 @@ function collectAudio(dir) { for (const file of fs.readdirSync(dir, { withFileTy
 collectAudio('public/assets');
 fs.writeFileSync('public/assets/site-audio.json', JSON.stringify(audioFiles.sort()));
 fs.copyFileSync('spooky.html', 'public/spooky.html');
-// Fail the build if any deployed HTML page bypasses the global homework check.
+
 for (const file of fs.readdirSync('public').filter(name => name.endsWith('.html'))) {
  if (!fs.readFileSync('public/' + file, 'utf8').includes('/assets/homework-access.js')) throw Error('Missing homework guard: ' + file);
 }
 
-// Reuse the real media pools from the existing game advertisements.
+
 const adHtml = fs.readFileSync('index.html', 'utf8');
 const vmAds = require('node:vm');
 const gdAds = JSON.parse(adHtml.match(/const GD_AD_VIDEOS = (\[[^;]+\]);/)[1]);

@@ -1,4 +1,4 @@
-/* Fan-made Geometry Dash reference. Scoped: no changes to the other versions. */
+
 .dash-theme { --dash-accent:#713cce; --dash-glow:#61f6fd; }
 .dash-game { background:linear-gradient(135deg,#10142bf0,#151c39e8),repeating-linear-gradient(0deg,transparent 0 39px,#68cce422 40px),repeating-linear-gradient(90deg,transparent 0 39px,#68cce422 40px)!important;color:#effcff; }
 .dash-game header { background:linear-gradient(110deg,#151229,var(--dash-accent))!important;border-bottom:4px solid #5cf8b0; }
@@ -14,7 +14,7 @@
 .dash-piece { filter:drop-shadow(0 0 2px #7bf6ff); }
 
 .gd-skip-cube { display:inline-grid;place-items:center;background:transparent!important;border:0!important;overflow:visible!important;border-radius:0!important;padding:0; }
-/* 64% × sqrt(2) < 100%: rotating corners stay inside the timer at every angle. */
+
 .gd-timer-cube { display:block;width:64%;height:64%;object-fit:contain;transition:transform .1s linear; }
 .gd-skip-cube .skip-clock-hand { display:none; }
 @media(prefers-reduced-motion:reduce) { .gd-timer-cube { transform:none!important;transition:none; } }

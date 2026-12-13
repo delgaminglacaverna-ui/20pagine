@@ -1,4 +1,4 @@
-/* Text-only overrides: never insert HTML or touch game identifiers/classes. */
+
 (function (root) {
   let overrides = Object.create(null), templates = [];
   function set(values) {
@@ -24,7 +24,7 @@
     try {
       const response = await fetch('/api/content', { signal: controller.signal, cache: 'no-store' });
       if (response.ok) set((await response.json()).overrides);
-    } catch { /* Local games must work even if the content service is unavailable. */ }
+    } catch {                                                                         }
     finally { clearTimeout(timeout); }
   }
   root.SiteText = { set, text, load };

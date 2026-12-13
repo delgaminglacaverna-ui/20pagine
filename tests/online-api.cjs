@@ -150,7 +150,7 @@ test('boring online uses standard rules and server-authoritative checkmate', asy
   const service = createService(memoryStore());
   const white = await request(service,'POST',undefined,undefined,undefined,{ variant:'boring' });
   const black = await request(service,'POST',white.id,'join',undefined,{ variant:'risio' });
-  // Fool's mate: f3 e5 g4 Qh4# on a genuine 8x8 board.
+
   await rejects(request(service,'POST',white.id,'move',white.token,{ ply:0,move:'85,65,0' }),400);
   let state;
   for (const [ply,move] of ['53,45,0','12,28,0','54,38,0','3,39,0'].entries())

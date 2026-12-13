@@ -13,7 +13,7 @@ module.exports = async (req, res) => {
     if (!body || typeof body !== 'object' || Array.isArray(body)) throw auth.error(400, 'Richiesta non valida.');
     if (Buffer.byteLength(JSON.stringify(body)) > 200000) throw auth.error(413, 'Richiesta troppo grande.');
     if (req.method === 'POST') {
-      // Cookie authentication must not be usable by cross-site forms/fetches.
+
       const host = req.headers.host;
       let origin;
       try { origin = new URL(req.headers.origin).host; } catch {}

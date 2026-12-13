@@ -19,7 +19,7 @@
   function save(snapshot) {
     if (!snapshot.moves?.length || snapshot.moves.length > 600) return;
     const games = read(), old = games.find(g => g.id === snapshot.id);
-    // Whitelist fields: never persist online tokens, passwords or user IPs.
+
     const game = { id: snapshot.id, createdAt: old?.createdAt || Date.now(), updatedAt: Date.now(), variant: snapshot.variant, mode: snapshot.mode,
       frenchSides: Array.isArray(snapshot.frenchSides) ? snapshot.frenchSides.filter(side => side === 1 || side === -1) : null,
       result: String(snapshot.result || 'none').slice(0, 30), turn: snapshot.turn,
@@ -108,7 +108,7 @@
             cancelWorker = () => { stop(); resolve(null); };
           });
           if (!running || !result) break;
-          // Merge into the latest saved record: a live game may have advanced meanwhile.
+
           const games = read(), current = games.find(g => g.id === id); if (!current) break;
           if (JSON.stringify(current.moves.slice(0, i + 1)) !== JSON.stringify(game.moves.slice(0, i + 1))) break;
           current.notes ||= []; current.notes[i] ||= {};

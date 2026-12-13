@@ -1,4 +1,4 @@
-// Groq Orpheus Daniel speech and a request-spawned music disc.
+
 (function(root){
  function intent(text,{hasSong=false}={}){
   const t=text.toLowerCase().replace(/[’']/g,' ').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
