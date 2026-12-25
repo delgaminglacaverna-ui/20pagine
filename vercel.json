@@ -15,6 +15,14 @@
   },
   "rewrites": [
     {
+      "source": "/bloodaltar",
+      "destination": "/bloodaltar.html"
+    },
+    {
+      "source": "/bloodaltar/",
+      "destination": "/bloodaltar.html"
+    },
+    {
       "source": "/neighbor",
       "destination": "/spooky.html"
     },
