@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/assets/homework-access.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloodaltar (Bank) | The Battle Bricks · Custom Wiki</title>
+<meta name="description" content="Bloodaltar Bank custom Christmas rework: Blood economy, spell statistics and Blight mechanics.">
+<link rel="stylesheet" href="/assets/bloodaltar.css">
+<script src="/assets/bloodaltar.js" defer></script>
+</head>
+<body>
+<header class="community-header"><div class="ch-inner"><a class="ch-name" href="/">The Battle Bricks · Custom Wiki</a><div class="ch-tools"><a href="/tarnished-sword">Tarnished Sword</a></div></div></header>
+<nav class="local-nav" aria-label="Article navigation"><ul><li><a href="#usage">Usage</a></li><li><a href="#stats">Stats</a></li><li><a href="#blight">Blight</a></li><li><a href="#history">Update History</a></li><li><a href="#trivia">Trivia</a></li></ul></nav>
+<main class="page">
+<div class="page-header"><div><div class="categories-bar">Bank · Blood · Custom rework</div><h1>Bloodaltar (Bank)</h1></div></div>
+<p class="bank-note"><strong>Custom Christmas version — December 25, 2026.</strong> This page documents the requested strongest-version rework, not an official game update or a reproduction of the original Fandom article.</p>
+<div class="bank-layout"><article>
+<p><strong>Bloodaltar</strong> is a Bank that generates Blood for spells and summons Blight. Enemy kills award <strong>66.7% of normal bounty</strong> alongside Blood: a 33.3% bounty reduction, matching Investment Bank’s rate. Bank income remains <strong>Default</strong>.</p>
+<nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#usage">Usage</a></li><li><a href="#stats">Stats</a></li><li><a href="#blight">Blight</a></li><li><a href="#history">Update History</a><ul><li><a href="#December_25_2026">December 25, 2026 · Custom Christmas buffs</a></li></ul></li><li><a href="#trivia">Trivia</a></li></ol></nav>
+<section id="usage"><h2>Usage</h2>
+<p><strong>Enemy bounty is reduced by 33.3%, not removed.</strong> Bloodaltar retains 66.7% of normal enemy bounty in addition to its Blood generation and Default income.</p>
+<p>Passive Blood growth is increased by <strong>10% (×1.10)</strong>. Enemy-kill Blood multipliers remain <strong>1.25×</strong>, or <strong>1.5× with Gold</strong>. Store up to <strong>40 Blood</strong>; capacity usage is <strong>0.5</strong>.</p>
+<p>Allied deaths reduce only progress toward the next Blood point, <strong>never accumulated Blood points</strong>. This progress loss is reduced by <strong>15% (×0.85)</strong>. Gold does not double the allied-death penalty.</p>
+<p>Spend Blood on Bloodstones, Crystal Rain, Smite or Blight. The 20% spell damage buff applies only to abilities 1–3; it does not increase Blight’s melee damage or special effects.</p>
+</section>
+<section id="stats"><h2>Stats</h2>
+<ul><li>Income: Default; enemy bounty: 66.7% of normal.</li><li>Blood cap: 40. Capacity usage: 0.5.</li><li>Star damage multipliers: 1★ = 1×, 2★ = 1.5×, 3★ = 2×.</li></ul>
+<h3>Spell damage</h3><p>Reference totals below are at one star. Smite totals include its direct and area lightning damage, excluding pellets.</p>
+<div class="table-scroll"><table class="bank-table" id="spell-reference"><caption>One-star damage by level</caption><thead><tr><th scope="col">Ability</th><th scope="col">Level 0</th><th scope="col">Level 10</th><th scope="col">Level 20</th><th scope="col">Blood</th><th scope="col">Cooldown</th></tr></thead><tbody>
+<tr><th scope="row">Bloodstones</th><td>90</td><td>234</td><td>378</td><td>3</td><td>7s</td></tr>
+<tr><th scope="row">Crystal Rain</th><td>432</td><td>1,152</td><td>1,872</td><td>6</td><td>15s</td></tr>
+<tr><th scope="row">Smite · lightning</th><td>240</td><td>720</td><td>1,200</td><td>9</td><td>30s</td></tr>
+</tbody></table></div>
+<ul><li><strong>Bloodstones:</strong> 3 stones, each dealing 30 base damage +4.8 per level. Total: 90 +14.4 per level.</li><li><strong>Crystal Rain:</strong> 20 crystals, each dealing 21.6 base damage +3.6 per level. Total: 432 +72 per level.</li><li><strong>Smite:</strong> 150 direct damage +30 per level; 90 area damage +18 per level; 30 per pellet +6 per level. Lightning total: 240 +48 per level. Do not apply another 20% increase to these values.</li></ul>
+<h3>Level &amp; star calculator</h3>
+<div class="bank-controls"><label for="bank-level">Level <output id="level-value" for="bank-level">0</output></label><input id="bank-level" type="range" min="0" max="20" value="0" step="1"><label for="bank-stars">Stars</label><select id="bank-stars"><option value="1">1★ · 1×</option><option value="1.5">2★ · 1.5×</option><option value="2">3★ · 2×</option></select></div>
+<p>Calculated damage: <output id="spell-result" aria-live="polite">Bloodstones: 90 · Crystal Rain: 432 · Smite lightning: 240 · Smite pellet: 30</output></p>
+</section>
+<section id="blight"><h2>Blight</h2>
+<p>Summon cost: <strong>20 Blood</strong> · Cooldown: <strong>120 seconds</strong> · Heal Saturation: <strong>0</strong>.</p>
+<div class="table-scroll"><table class="bank-table"><caption>Blight base stats</caption><thead><tr><th scope="col">Health</th><th scope="col">Damage</th><th scope="col">Attack rate</th><th scope="col">Range</th><th scope="col">Speed</th><th scope="col">Armor / Resistance</th></tr></thead><tbody><tr><td>2,000</td><td>45</td><td>1</td><td>7</td><td>6</td><td>0 / 0</td></tr></tbody></table></div>
+<p>Magnification remains <strong>120% at level 0 → 520% at level 20</strong>. The spell-only damage increase does not buff these base stats.</p>
+<h3>Hemorrhage</h3><p>While walking or using its main attack, Blight loses <strong>1/120 of maximum Health every 0.5 seconds</strong>. Hemorrhage accelerates after 90 seconds; its damage is not doubled by this rework. Before 150 seconds, self-decay has a <strong>1 HP floor</strong>. At 150 seconds and later, only that floor is removed, so self-decay can kill Blight. Enemies can kill Blight at any time, including before 150 seconds.</p>
+<h3>Red Rage</h3><p>The first time Blight reaches half Health or below, it produces a <strong>20 base damage explosion within 3 studs</strong> and permanently gains <strong>1.5× damage</strong>.</p></section>
+<section id="history"><h2>Update History</h2><h3>2026</h3><h4 id="December_25_2026">December 25 · Custom Christmas buffs</h4>
+<table class="bank-table"><caption>Requested rework changes</caption><thead><tr><th scope="col">Type</th><th scope="col">Change</th></tr></thead><tbody>
+<tr><td class="buff">Buff</td><td>Enemy bounty restored to 66.7% of normal, alongside Blood; Default income retained.</td></tr>
+<tr><td class="buff">Buff</td><td>Passive Blood growth increased by 10%.</td></tr>
+<tr><td class="buff">Buff</td><td>Allied deaths affect only next-point progress, with 15% less loss; accumulated Blood is safe.</td></tr>
+<tr><td class="buff">Buff</td><td>Abilities 1–3 receive the spell-only 20% damage increase; listed Smite values already include the intended adjustment.</td></tr>
+<tr><td class="buff">Buff</td><td>Blight’s Hemorrhage cannot self-kill before 150 seconds, without preventing enemy kills.</td></tr>
+<tr><td class="buff">Buff</td><td>Blood cap set to 40.</td></tr>
+<tr><td class="buff">Reversions</td><td>Recharge nerf reverted: Blight cooldown 240 → 120 seconds. Gold’s doubled allied-death loss removed. Blight summon cost restored to 20 Blood; Heal Saturation restored to 0; capacity usage restored from 0.4 to 0.5.</td></tr>
+</tbody></table></section>
+<section id="trivia"><h2>Trivia</h2><p>Earlier descriptions said Bloodaltar removed enemy bounty entirely. That is historical, not the current mechanic on this custom page: the December 25 rework retains 66.7% of bounty alongside Blood.</p></section>
+</article><aside class="bank-card" aria-label="Bloodaltar summary"><h2>Bloodaltar</h2><p>Bank / Blood economy</p><dl class="bank-stats"><dt>Income</dt><dd>Default</dd><dt>Enemy bounty</dt><dd>66.7%</dd><dt>Blood cap</dt><dd>40</dd><dt>Capacity</dt><dd>0.5</dd><dt>Passive growth</dt><dd>×1.10</dd><dt>Kill Blood</dt><dd>×1.25</dd><dt>Gold kill Blood</dt><dd>×1.5</dd><dt>Blight cost</dt><dd>20 Blood</dd><dt>Blight cooldown</dt><dd>120s</dd></dl><hr><p>Spells scale with level and stars. Blight’s melee and specials are excluded from the spell-only buff.</p><a href="#stats">View damage tables ↓</a></aside></div>
+</main><footer>20 Pagine · Custom Battle Bricks reference · <a href="/tarnished-sword">Tarnished Sword</a> · <a href="#">Back to top ↑</a></footer>
+</body></html>
